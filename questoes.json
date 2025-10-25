@@ -1,0 +1,2703 @@
+
+[
+  {
+    "enunciado": "Qual é a origem do esporte Atletismo?",
+    "alternativas": {
+      "A": {
+        "texto": "Roma Antiga",
+        "explicacao_incorreta": "O Atletismo surgiu na Grécia Antiga, não em Roma."
+      },
+      "B": {
+        "texto": "Grécia Antiga",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Egito Antigo",
+        "explicacao_incorreta": "Embora o Egito Antigo tivesse práticas esportivas, o Atletismo como o conhecemos surgiu na Grécia Antiga."
+      },
+      "D": {
+        "texto": "Brasil Colônia",
+        "explicacao_incorreta": "O Atletismo é um esporte milenar, muito anterior ao período do Brasil Colônia. Sua origem ocorreu na Antiguidade."
+      },
+      "E": {
+        "texto": "Pérsia",
+        "explicacao_incorreta": "A origem do Atletismo, conforme o material de referência, está ligada à mitologia e aos costumes da Grécia Antiga."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "'O esporte Atletismo surgiu na Grécia antiga'."
+  },
+  {
+    "enunciado": "A palavra 'atletismo' deriva de qual raiz grega e o que ela significa?",
+    "alternativas": {
+      "A": {
+        "texto": "ATHENA, que significa sabedoria.",
+        "explicacao_incorreta": "Atena é a deusa da sabedoria, mas a palavra 'atletismo' não deriva de seu nome. A raiz correta está relacionada à competição."
+      },
+      "B": {
+        "texto": "HÉRCULES, que significa força.",
+        "explicacao_incorreta": "Hércules é uma figura mitológica associada à força e ao atletismo, mas a palavra em si não deriva de seu nome. A raiz correta é ÁTHIOS."
+      },
+      "C": {
+        "texto": "ÁTHIOS, que significa competição.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "OLIMPO, que significa morada dos deuses.",
+        "explicacao_incorreta": "Olimpo é o nome da montanha dos deuses, mas não é a raiz da palavra 'atletismo'. A origem está no conceito de competição."
+      },
+      "E": {
+        "texto": "STADION, que significa corrida.",
+        "explicacao_incorreta": "Stadion é a palavra grega para estádio ou uma prova de corrida, mas a palavra 'atletismo' tem uma raiz mais ampla, que significa competição em geral."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "No subtítulo 'A Origem do nome Atletismo', o texto informa: 'A palavra atletismo é derivada da raiz grega ÁTHIOS, que significa competição'."
+  },
+  {
+    "enunciado": "Segundo a mitologia grega citada no texto, qual herói realizou competições esportivas, conforme narrado por Homero na Ilíada?",
+    "alternativas": {
+      "A": {
+        "texto": "Hércules",
+        "explicacao_incorreta": "Embora Hércules seja mencionado no texto como organizador de uma prova de corrida, a passagem da Ilíada citada refere-se a Aquiles."
+      },
+      "B": {
+        "texto": "Ulisses",
+        "explicacao_incorreta": "Ulisses é citado na passagem da Ilíada como um competidor na corrida, não como o organizador da competição."
+      },
+      "C": {
+        "texto": "Teseu",
+        "explicacao_incorreta": "Teseu é um famoso herói grego, mas não é mencionado no texto como organizador de competições esportivas."
+      },
+      "D": {
+        "texto": "Aquiles",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Perseu",
+        "explicacao_incorreta": "Perseu é outro herói da mitologia grega, mas o texto da Ilíada citado aponta para Aquiles como o organizador dos jogos."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto afirma: '...Homero, em seu poema épico, a Ilíada, conta que Aquiles realizou competições esportivas...'."
+  },
+  {
+    "enunciado": "Qual era o principal costume dos gregos ao realizar competições esportivas na antiguidade?",
+    "alternativas": {
+      "A": {
+        "texto": "Ganhar prêmios em dinheiro e fama.",
+        "explicacao_incorreta": "Embora a fama fosse uma consequência, o motivo principal, segundo o texto, era de caráter religioso e social."
+      },
+      "B": {
+        "texto": "Honrar os deuses e homenagear os visitantes.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Apenas para treinamento militar.",
+        "explicacao_incorreta": "O treinamento militar era uma das finalidades da ginástica, mas as competições esportivas em geral tinham um propósito mais amplo de honrar os deuses."
+      },
+      "D": {
+        "texto": "Resolver disputas políticas entre cidades-estado.",
+        "explicacao_incorreta": "As competições podiam ter implicações políticas, mas o costume fundamental citado no texto era religioso e de hospitalidade."
+      },
+      "E": {
+        "texto": "Exibir a superioridade física sobre outros povos.",
+        "explicacao_incorreta": "A exibição de força era parte das competições, mas a motivação central descrita no material era honrar as divindades e os convidados."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto sobre 'Como surgiu o Atletismo' conclui que: 'Os gregos tinham o costume de realizar competições esportivas para honrar os deuses e homenagear os visitantes'."
+  },
+  {
+    "enunciado": "Qual foi o ano em que o Atletismo surgiu oficialmente, com os primeiros registros dos jogos, segundo o texto?",
+    "alternativas": {
+      "A": {
+        "texto": "884 a.C.",
+        "explicacao_incorreta": "Este ano (884 a.C.) é mencionado como a data em que Pítia sugeriu a volta dos jogos, mas os registros só ocorreram mais tarde."
+      },
+      "B": {
+        "texto": "1896 d.C.",
+        "explicacao_incorreta": "Este é o ano da primeira edição dos Jogos Olímpicos da Era Moderna, muito depois do surgimento do atletismo na antiguidade."
+      },
+      "C": {
+        "texto": "108 a.C.",
+        "explicacao_incorreta": "Este número (108) corresponde à diferença de anos entre a sugestão e o registro dos jogos, não ao ano do surgimento."
+      },
+      "D": {
+        "texto": "776 a.C.",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "1811 d.C.",
+        "explicacao_incorreta": "Este é o ano da criação da primeira escola de ginástica artística por Friedrich Jahn, não do surgimento do atletismo."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "Na seção 'Quando surgiu o Atletismo', o texto diz: 'O Atletismo surgiu em 776 a.C... só houveram registros desses jogos 108 anos depois [da sugestão de 884 a.C]'."
+  },
+  {
+    "enunciado": "Na antiguidade, a corrida no estádio grego tinha um percurso de 192,27 metros. Como essa prova era popularmente chamada?",
+    "alternativas": {
+      "A": {
+        "texto": "Maratona de Ulisses",
+        "explicacao_incorreta": "Maratona é uma prova muito mais longa e com outra origem histórica. O nome da prova estava relacionado a Hércules."
+      },
+      "B": {
+        "texto": "600 pés de Hércules",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Díscobolo",
+        "explicacao_incorreta": "Discóbolo refere-se ao lançamento de disco, não a uma prova de corrida."
+      },
+      "D": {
+        "texto": "Dólico",
+        "explicacao_incorreta": "Dólico era o nome de uma corrida mais longa, com 12 voltas, não a de uma única volta no estádio."
+      },
+      "E": {
+        "texto": "Diualo",
+        "explicacao_incorreta": "Diualo era o nome da corrida de duas voltas na pista, não a de percurso único de 192,27 metros."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto sobre 'A corrida' informa que o percurso de 192,27 metros 'a chamavam de 600 pés de Hércules, como uma forma de homenagear o semideus'."
+  },
+  {
+    "enunciado": "No atletismo antigo, como era chamada a modalidade de corrida que consistia em 12 voltas completas na pista?",
+    "alternativas": {
+      "A": {
+        "texto": "Maratona",
+        "explicacao_incorreta": "A maratona é uma corrida de longa distância moderna com uma origem lendária específica, diferente da prova de 12 voltas no estádio."
+      },
+      "B": {
+        "texto": "Diualo",
+        "explicacao_incorreta": "O texto especifica que o diualo era a corrida de duas voltas na pista."
+      },
+      "C": {
+        "texto": "Stadion",
+        "explicacao_incorreta": "Stadion era a corrida de uma única volta, correspondente aos '600 pés de Hércules'."
+      },
+      "D": {
+        "texto": "Pentatlo",
+        "explicacao_incorreta": "Pentatlo era uma competição combinada de cinco provas, não apenas uma corrida."
+      },
+      "E": {
+        "texto": "Dólico",
+        "explicacao_incorreta": null
+      }
+    },
+    "respostaCorreta": "E",
+    "justificativa": "O texto explica: 'Posteriormente, eles passaram a realizar corridas mais longas que consistiam em 12 voltas completas, a qual chamaram de dólico'."
+  },
+  {
+    "enunciado": "Além dos dardos, quais outros materiais eram utilizados nos lançamentos do atletismo antigo?",
+    "alternativas": {
+      "A": {
+        "texto": "Martelos de madeira e pesos de chumbo.",
+        "explicacao_incorreta": "O lançamento de martelo é uma modalidade moderna e o texto não menciona pesos de chumbo, mas sim outros materiais."
+      },
+      "B": {
+        "texto": "Bolas de couro e lanças de bambu.",
+        "explicacao_incorreta": "O texto não cita bolas de couro ou lanças de bambu; os materiais eram mais rústicos e pesados."
+      },
+      "C": {
+        "texto": "Pedras e discos de ferro ou bronze.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Arcos e flechas.",
+        "explicacao_incorreta": "Arco e flecha era uma prática de caça e guerra, mas não uma modalidade de lançamento do atletismo olímpico antigo descrito no texto."
+      },
+      "E": {
+        "texto": "Apenas dardos de madeira.",
+        "explicacao_incorreta": "O texto é claro ao afirmar que, além dos dardos, outros objetos também eram arremessados."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Na seção 'Lançamentos', o texto afirma: 'Além dos dardos, os lançamentos também eram feitos com pedras e discos de ferro ou bronze'."
+  },
+  {
+    "enunciado": "Como era determinado o vencedor na prova de salto do atletismo antigo?",
+    "alternativas": {
+      "A": {
+        "texto": "Pela maior altura alcançada em um único salto.",
+        "explicacao_incorreta": "A modalidade descrita era de salto em distância, não em altura. O critério para vitória também era diferente."
+      },
+      "B": {
+        "texto": "Pelo salto mais longo realizado em uma única tentativa.",
+        "explicacao_incorreta": "O vencedor não era definido por uma única tentativa, mas pela combinação de várias."
+      },
+      "C": {
+        "texto": "Pela soma total da distância dos três saltos de cada competidor.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Pela média da distância de cinco saltos.",
+        "explicacao_incorreta": "O texto especifica que cada competidor tinha direito a três saltos, não cinco, e o critério era a soma, não a média."
+      },
+      "E": {
+        "texto": "Pela avaliação da beleza e técnica do salto, feita por juízes.",
+        "explicacao_incorreta": "A avaliação era puramente quantitativa (distância), não qualitativa (beleza do movimento), de acordo com a descrição no texto."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto sobre 'Saltos' explica: 'Cada competidor poderia saltar três vezes e o vencedor da prova era o que conseguisse uma distância maior no salto. Essa distância era a soma total dos três saltos'."
+  },
+  {
+    "enunciado": "A Ginástica Artística, um esporte técnico-combinatório, exige um conjunto de capacidades físicas. Qual das alternativas abaixo NÃO corresponde a uma dessas capacidades citadas no material?",
+    "alternativas": {
+      "A": {
+        "texto": "Força e flexibilidade",
+        "explicacao_incorreta": "Força e flexibilidade são mencionadas diretamente no texto como capacidades exigidas pela ginástica artística."
+      },
+      "B": {
+        "texto": "Agilidade e coordenação",
+        "explicacao_incorreta": "Agilidade e coordenação são citadas no texto como movimentos técnicos que exigem essas capacidades."
+      },
+      "C": {
+        "texto": "Resistência de longa duração",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Precisão",
+        "explicacao_incorreta": "A precisão é uma das primeiras capacidades mencionadas que os movimentos técnicos da ginástica artística exigem."
+      },
+      "E": {
+        "texto": "Equilíbrio",
+        "explicacao_incorreta": "O equilíbrio é explicitamente listado como uma das capacidades físicas essenciais para a ginástica artística."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "A apresentação sobre Ginástica Artística afirma que os movimentos 'exigem precisão, força, flexibilidade, agilidade, coordenação e equilíbrio'. Resistência de longa duração, típica de provas como a maratona, não é mencionada como uma característica principal da ginástica artística."
+  },
+  {
+    "enunciado": "Qual era o principal intuito da prática da Ginástica Artística para os gregos na antiguidade?",
+    "alternativas": {
+      "A": {
+        "texto": "Apenas competir nos Jogos Olímpicos para obter fama.",
+        "explicacao_incorreta": "Embora a competição fosse importante, a prática da ginástica tinha um propósito mais fundamental relacionado à saúde e preparação."
+      },
+      "B": {
+        "texto": "A junção perfeita entre mente e corpo, e a preparação para outros esportes e treinamento militar.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Desenvolver apenas a força física para o trabalho braçal.",
+        "explicacao_incorreta": "O objetivo era mais holístico, buscando um equilíbrio entre mente e corpo, não apenas a força para o trabalho."
+      },
+      "D": {
+        "texto": "Criar espetáculos de entretenimento para a nobreza.",
+        "explicacao_incorreta": "A prática da ginástica era mais voltada para o desenvolvimento pessoal e preparação, e não primariamente como forma de entretenimento."
+      },
+      "E": {
+        "texto": "Ganhar flexibilidade para apresentações de dança.",
+        "explicacao_incorreta": "A flexibilidade era uma consequência e um benefício, mas o intuito principal era mais amplo, englobando a preparação física geral e a união mente-corpo."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto sobre a 'História' da ginástica afirma: 'Os gregos da antiguidade acreditavam que a Ginástica Artística era a junção perfeita entre mente e corpo... Ela também era ensinada como uma preparação para outros esportes, além de treinamento militar'."
+  },
+  {
+    "enunciado": "Quem é conhecido como o 'pai da ginástica' por ter criado a primeira escola de ginástica artística em 1811?",
+    "alternativas": {
+      "A": {
+        "texto": "Barão Pierre de Coubertin",
+        "explicacao_incorreta": "Pierre de Coubertin é o fundador dos Jogos Olímpicos da Era Moderna, não o 'pai da ginástica'."
+      },
+      "B": {
+        "texto": "Friedrich Ludwig Christoph Jahn",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Homero",
+        "explicacao_incorreta": "Homero foi um poeta grego que narrou eventos esportivos, mas não é o criador da ginástica moderna."
+      },
+      "D": {
+        "texto": "Oleg Ostapenko",
+        "explicacao_incorreta": "Oleg Ostapenko foi um treinador de ginástica, inclusive de Daiane dos Santos, mas não o criador da modalidade."
+      },
+      "E": {
+        "texto": "Arthur Zanetti",
+        "explicacao_incorreta": "Arthur Zanetti é um ginasta brasileiro campeão olímpico, uma figura contemporânea, não o fundador histórico da ginástica."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto de história da ginástica diz: 'O alemão Friedrich Ludwig Christoph Jahn... criou a primeira escola de ginástica artística, no ano de 1811. O \"pai da ginástica\" como ficou conhecido...'"
+  },
+  {
+    "enunciado": "Em que edição dos Jogos Olímpicos a Ginástica Artística estreou na Era Moderna?",
+    "alternativas": {
+      "A": {
+        "texto": "Amsterdã 1928",
+        "explicacao_incorreta": "Em Amsterdã 1928, as mulheres passaram a competir na ginástica, mas a estreia da modalidade para homens foi antes."
+      },
+      "B": {
+        "texto": "Montreal 1976",
+        "explicacao_incorreta": "Esta edição ficou famosa pela performance de Nadia Comaneci, mas a ginástica já era um esporte olímpico há muito tempo."
+      },
+      "C": {
+        "texto": "Londres 2012",
+        "explicacao_incorreta": "Nesta edição, Arthur Zanetti ganhou a primeira medalha de ouro para o Brasil na ginástica, mas a modalidade já existia desde o início dos jogos modernos."
+      },
+      "D": {
+        "texto": "Atenas 1896",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Rio 2016",
+        "explicacao_incorreta": "A edição do Rio 2016 foi marcante para o Brasil, mas a estreia da ginástica ocorreu na primeira edição da Era Moderna."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto sobre a história da ginástica afirma: 'A ginástica artística está presente nos Jogos Olímpicos desde a primeira edição da Era Moderna, em Atenas 1896'."
+  },
+  {
+    "enunciado": "Quais são os dois elementos principais avaliados em cada prova de ginástica artística?",
+    "alternativas": {
+      "A": {
+        "texto": "A força do atleta e a velocidade do movimento.",
+        "explicacao_incorreta": "Força é importante, mas a avaliação considera a dificuldade e a qualidade da execução, não a velocidade em si."
+      },
+      "B": {
+        "texto": "A popularidade do ginasta e a reação do público.",
+        "explicacao_incorreta": "A avaliação na ginástica artística é técnica e baseada em critérios objetivos, não na popularidade ou na reação da torcida."
+      },
+      "C": {
+        "texto": "A altura do ginasta e o peso do equipamento.",
+        "explicacao_incorreta": "As características físicas do atleta não são elementos de avaliação da performance, que se baseia na série apresentada."
+      },
+      "D": {
+        "texto": "O tempo total da apresentação e o número de acrobacias.",
+        "explicacao_incorreta": "Embora haja limites de tempo, o tempo em si não é um critério de pontuação. A avaliação foca na qualidade e complexidade, não apenas na quantidade de acrobacias."
+      },
+      "E": {
+        "texto": "A dificuldade da série e a execução dos movimentos.",
+        "explicacao_incorreta": null
+      }
+    },
+    "respostaCorreta": "E",
+    "justificativa": "Um dos textos sobre ginástica artística informa: 'Na ginástica artística, a cada prova o atleta é avaliado de acordo com a dificuldade da série e a execução dos movimentos'."
+  },
+  {
+    "enunciado": "Qual é a principal diferença na apresentação de solo entre homens e mulheres na ginástica artística?",
+    "alternativas": {
+      "A": {
+        "texto": "Os homens usam um tablado maior que as mulheres.",
+        "explicacao_incorreta": "O texto especifica que o tablado é quadrado com 12 metros de lado para ambos, não havendo diferença de tamanho."
+      },
+      "B": {
+        "texto": "As mulheres se apresentam com música, e os homens sem música.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Os homens não podem fazer acrobacias, apenas as mulheres.",
+        "explicacao_incorreta": "Ambos realizam séries de exercícios acrobáticos no solo; a principal diferença está no acompanhamento musical."
+      },
+      "D": {
+        "texto": "As mulheres têm mais tempo para a apresentação que os homens.",
+        "explicacao_incorreta": "Na verdade, segundo as regras gerais mencionadas nos slides, as mulheres têm de 70 a 90 segundos, enquanto os homens têm de 50 a 70 segundos, portanto a afirmação está correta, mas a diferença mais marcante e citada no aparelho solo é a música."
+      },
+      "E": {
+        "texto": "Os homens realizam a prova descalços e as mulheres com sapatilhas.",
+        "explicacao_incorreta": "O texto não faz menção a essa diferença de calçado, mas destaca claramente a presença ou ausência de música."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "Na descrição do aparelho 'Solo', o texto diz: 'As mulheres se apresentam com música e enquanto os homens fazem sua série sem música'."
+  },
+  {
+    "enunciado": "Qual dos aparelhos abaixo é exclusivo da competição masculina de ginástica artística?",
+    "alternativas": {
+      "A": {
+        "texto": "Trave de Equilíbrio",
+        "explicacao_incorreta": "A trave de equilíbrio é um aparelho exclusivo da competição feminina."
+      },
+      "B": {
+        "texto": "Salto sobre a mesa",
+        "explicacao_incorreta": "O salto sobre a mesa é um aparelho disputado tanto por homens quanto por mulheres."
+      },
+      "C": {
+        "texto": "Cavalo com alças",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Barras Assimétricas",
+        "explicacao_incorreta": "As barras assimétricas são um aparelho exclusivo da competição feminina."
+      },
+      "E": {
+        "texto": "Solo",
+        "explicacao_incorreta": "O solo é uma prova realizada tanto por homens quanto por mulheres."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto, na seção 'Homens', lista os aparelhos masculinos, incluindo o 'Cavalo com alças'. Os outros aparelhos mencionados ou são femininos (Trave, Barras Assimétricas) ou disputados por ambos (Salto, Solo)."
+  },
+  {
+    "enunciado": "Qual aparelho da ginástica artística feminina consiste em uma trave de metal revestida por espuma e couro onde as ginastas realizam apresentações com elementos obrigatórios?",
+    "alternativas": {
+      "A": {
+        "texto": "Barras Paralelas",
+        "explicacao_incorreta": "As barras paralelas são um aparelho masculino, não feminino."
+      },
+      "B": {
+        "texto": "Barras Assimétricas",
+        "explicacao_incorreta": "As barras assimétricas são duas barras em alturas diferentes, diferente da descrição de uma única trave."
+      },
+      "C": {
+        "texto": "Salto",
+        "explicacao_incorreta": "O salto envolve uma corrida e o apoio em uma mesa, não uma apresentação sobre uma trave."
+      },
+      "D": {
+        "texto": "Trave de Equilíbrio",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Cavalo com alças",
+        "explicacao_incorreta": "O cavalo com alças é um aparelho masculino e tem um formato diferente."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "A descrição do aparelho 'Trave de Equilíbrio' no texto é: 'sobre uma trave de metal, revestida por espuma e couro, as ginastas fazem apresentações com elementos obrigatórios'."
+  },
+  {
+    "enunciado": "Qual ginasta romena encantou o mundo em 1976 ao ser a primeira a obter uma nota 10 na ginástica artística feminina em Jogos Olímpicos?",
+    "alternativas": {
+      "A": {
+        "texto": "Larysa Latynina",
+        "explicacao_incorreta": "Larysa Latynina foi uma ginasta soviética famosa pelo grande número de medalhas, mas não pela primeira nota 10."
+      },
+      "B": {
+        "texto": "Daiane dos Santos",
+        "explicacao_incorreta": "Daiane dos Santos é uma ginasta brasileira, campeã mundial no solo, mas a primeira nota 10 foi obtida por outra atleta."
+      },
+      "C": {
+        "texto": "Rebeca Andrade",
+        "explicacao_incorreta": "Rebeca Andrade é uma ginasta brasileira multicampeã da atualidade, mas a primeira nota 10 olímpica é um marco histórico de outra ginasta."
+      },
+      "D": {
+        "texto": "Nadia Comaneci",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Simone Biles",
+        "explicacao_incorreta": "Simone Biles é considerada uma das maiores ginastas de todos os tempos, mas o feito da primeira nota 10 olímpica pertence a Nadia Comaneci."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "Na seção 'Curiosidades', o texto destaca: 'A romena Nadia Comaneci encantou o mundo nos Jogos Olímpicos de Montreal 1976. ...foi a primeira a obter nota 10 na ginástica artística feminina'."
+  },
+  {
+    "enunciado": "Quem foi a primeira brasileira a ser campeã mundial de ginástica artística, em Anaheim 2003?",
+    "alternativas": {
+      "A": {
+        "texto": "Rebeca Andrade",
+        "explicacao_incorreta": "Rebeca Andrade foi a primeira brasileira a ser campeã mundial no individual geral e no salto, mas a primeira campeã mundial do Brasil em um aparelho foi Daiane dos Santos."
+      },
+      "B": {
+        "texto": "Jade Barbosa",
+        "explicacao_incorreta": "Jade Barbosa é uma importante ginasta brasileira com medalhas em mundiais, mas a primeira a conquistar um ouro foi Daiane dos Santos."
+      },
+      "C": {
+        "texto": "Larysa Latynina",
+        "explicacao_incorreta": "Larysa Latynina foi uma ginasta soviética, não brasileira."
+      },
+      "D": {
+        "texto": "Flávia Saraiva",
+        "explicacao_incorreta": "Flávia Saraiva é uma ginasta brasileira de destaque, mas o primeiro título mundial do Brasil foi conquistado por Daiane dos Santos."
+      },
+      "E": {
+        "texto": "Daiane dos Santos",
+        "explicacao_incorreta": null
+      }
+    },
+    "respostaCorreta": "E",
+    "justificativa": "O texto afirma: 'A primeira brasileira a ser campeã mundial foi Daiane dos Santos, em Anaheim 2003'."
+  },
+  {
+    "enunciado": "Qual atleta conquistou a primeira medalha olímpica de ouro da história da ginástica artística do Brasil?",
+    "alternativas": {
+      "A": {
+        "texto": "Diego Hypolito",
+        "explicacao_incorreta": "Diego Hypolito conquistou uma medalha de prata olímpica no solo em 2016, mas a primeira de ouro foi de outro atleta."
+      },
+      "B": {
+        "texto": "Daiane dos Santos",
+        "explicacao_incorreta": "Daiane dos Santos foi campeã mundial, mas não conquistou uma medalha de ouro em Jogos Olímpicos."
+      },
+      "C": {
+        "texto": "Arthur Zanetti",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Rebeca Andrade",
+        "explicacao_incorreta": "Rebeca Andrade foi a primeira mulher brasileira a ganhar uma medalha de ouro olímpica na ginástica, mas a primeira medalha de ouro no geral (incluindo homens) foi de Arthur Zanetti."
+      },
+      "E": {
+        "texto": "Arthur Nory",
+        "explicacao_incorreta": "Arthur Nory conquistou uma medalha de bronze olímpica no solo em 2016, não a de ouro."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto diz claramente: 'A primeira medalha olímpica da história da ginástica artística do Brasil foi dourada. Nos Jogos Olímpicos de Londres 2012, Arthur Zanetti superou o chinês Chen Yibing e levou o ouro nas argolas'."
+  },
+  {
+    "enunciado": "Por que o Atletismo é conhecido como 'esporte-base'?",
+    "alternativas": {
+      "A": {
+        "texto": "Porque utiliza equipamentos muito básicos, como bastões e bolas.",
+        "explicacao_incorreta": "Embora alguns equipamentos sejam simples, o motivo de ser 'esporte-base' está relacionado aos movimentos que o compõem."
+      },
+      "B": {
+        "texto": "Porque é o esporte com o maior número de regras.",
+        "explicacao_incorreta": "A complexidade das regras não é o que o define como 'esporte-base'. A razão é a fundamentalidade de seus gestos."
+      },
+      "C": {
+        "texto": "Porque suas modalidades compreendem os movimentos mais comuns ao ser humano, como correr, lançar e saltar.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Porque foi o primeiro esporte a ser praticado em equipe.",
+        "explicacao_incorreta": "O atletismo tem provas individuais e em equipe (revezamento), mas sua característica de 'esporte-base' vem dos movimentos naturais."
+      },
+      "E": {
+        "texto": "Porque suas competições sempre acontecem na base de montanhas.",
+        "explicacao_incorreta": "A localização das competições não tem relação com o motivo de ser chamado de 'esporte-base'. A razão está na natureza de seus movimentos."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "A apresentação de slides sobre Atletismo afirma: 'Atletismo é a prática esportiva mais antiga, e por isso, é conhecido como o esporte-base de todos os outros. Suas modalidades compreendem os movimentos mais comuns para as pessoas desde a Antiguidade, como, por exemplo: corrida, lançamentos e saltos'."
+  },
+  {
+    "enunciado": "As provas de corrida do atletismo podem ser divididas em tipos. Quais são as duas grandes categorias de corridas mencionadas no material?",
+    "alternativas": {
+      "A": {
+        "texto": "Corridas de Velocidade e Corridas de Resistência",
+        "explicacao_incorreta": "Embora esses conceitos existam, as categorias principais de local de prova citadas no slide são outras."
+      },
+      "B": {
+        "texto": "Corridas Individuais e Corridas em Equipe",
+        "explicacao_incorreta": "Essa é uma forma de classificar, mas o slide divide as corridas pelo ambiente onde ocorrem."
+      },
+      "C": {
+        "texto": "Corridas de Pista e Corridas de Rua",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Corridas com Obstáculos e Corridas sem Obstáculos",
+        "explicacao_incorreta": "Essa é uma subdivisão dentro das corridas de pista, não a categoria principal de divisão."
+      },
+      "E": {
+        "texto": "Corridas Curtas e Corridas Longas",
+        "explicacao_incorreta": "Essa classificação se refere à distância, mas a divisão principal no material é baseada no local da prova."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O slide 'ATLETISMO (CORRIDAS)' divide os tipos de corrida em duas seções principais com os títulos 'PISTA' e 'CORRIDAS DE RUA'."
+  },
+  {
+    "enunciado": "Qual das seguintes provas NÃO é uma corrida de pista, segundo a lista apresentada?",
+    "alternativas": {
+      "A": {
+        "texto": "100 m, 200 m e 400 m (velocidade)",
+        "explicacao_incorreta": "Estas são explicitamente listadas como corridas de velocidade de pista."
+      },
+      "B": {
+        "texto": "800 m, 1.500 m, 5.000 m (meio-fundo)",
+        "explicacao_incorreta": "Estas são listadas como corridas de meio-fundo de pista."
+      },
+      "C": {
+        "texto": "Revezamentos 4 x 100 m e 4 x 400 m",
+        "explicacao_incorreta": "Os revezamentos são mencionados como provas de pista."
+      },
+      "D": {
+        "texto": "Meia maratona (21 km)",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Corridas com barreiras (100 m, 110 m e 400 m)",
+        "explicacao_incorreta": "As corridas com barreiras são citadas como uma das modalidades de pista."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "A meia maratona e a maratona são listadas na categoria 'CORRIDAS DE RUA', e não na categoria 'PISTA'."
+  },
+  {
+    "enunciado": "Na corrida de revezamento 4x100 metros, qual é a regra se o bastão cair durante a passagem?",
+    "alternativas": {
+      "A": {
+        "texto": "A equipe é imediatamente desclassificada.",
+        "explicacao_incorreta": "A desclassificação não é automática. Existe um procedimento correto para recuperar o bastão."
+      },
+      "B": {
+        "texto": "O corredor que receberia o bastão pode pegá-lo e continuar a prova.",
+        "explicacao_incorreta": "A regra é específica sobre quem deve pegar o bastão. Não é o atleta que iria recebê-lo."
+      },
+      "C": {
+        "texto": "O corredor que segurava o bastão deve voltar, pegá-lo e repetir a passagem.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Qualquer membro da equipe pode entrar na pista para devolver o bastão.",
+        "explicacao_incorreta": "Apenas o atleta envolvido na passagem pode recuperar o bastão, para não interferir na prova."
+      },
+      "E": {
+        "texto": "A equipe pode continuar a corrida sem o bastão, recebendo uma punição de tempo.",
+        "explicacao_incorreta": "A corrida só é válida com o bastão na mão. Correr sem o bastão invalida a prova da equipe."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O slide sobre 'CORRIDA DE REVEZAMENTO' explica: 'Se o bastão cai durante a passagem, o corredor que segurava anteriormente o bastão deve voltar à zona de passagem e repetir o movimento para o companheiro'."
+  },
+  {
+    "enunciado": "Qual é o comprimento da zona de troca do bastão no revezamento 4x100m e como ela é delimitada?",
+    "alternativas": {
+      "A": {
+        "texto": "10 metros de comprimento, localizada exatamente na linha de chegada.",
+        "explicacao_incorreta": "A zona de troca é mais longa e não fica na linha de chegada, mas sim em pontos específicos da pista."
+      },
+      "B": {
+        "texto": "20 metros de comprimento, estendendo-se da marca dos 90 metros do corredor anterior até a marca dos 10 metros do corredor seguinte.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "30 metros de comprimento, permitindo que o atleta comece a correr bem antes para ganhar velocidade.",
+        "explicacao_incorreta": "O comprimento correto da zona é de 20 metros. A zona de aceleração é um conceito relacionado, mas a zona de troca tem essa medida específica."
+      },
+      "D": {
+        "texto": "Uma área de 5 metros, onde a troca deve ser feita com os atletas parados.",
+        "explicacao_incorreta": "A zona é bem maior que 5 metros e a troca é feita com os atletas em movimento para manter a velocidade."
+      },
+      "E": {
+        "texto": "Não há uma zona delimitada, a troca pode ser feita em qualquer lugar da pista.",
+        "explicacao_incorreta": "A troca do bastão é estritamente regulamentada e deve ocorrer dentro de uma área específica para ser válida."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O material sobre revezamento detalha: 'A zona de troca no revezamento 4x100 é a área da pista onde o bastão é transferido... Com 20 metros de comprimento, ela se estende da marca dos 90 metros do corredor anterior até a marca dos 10 metros do corredor seguinte'."
+  },
+  {
+    "enunciado": "Quais são os quatro tipos de provas de salto realizados no campo do atletismo?",
+    "alternativas": {
+      "A": {
+        "texto": "Salto em altura, salto ornamental, salto com vara e salto em distância.",
+        "explicacao_incorreta": "Salto ornamental é uma modalidade da natação, não do atletismo."
+      },
+      "B": {
+        "texto": "Salto em altura, salto com vara, salto em distância e salto triplo.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Salto em distância, salto carpado, salto triplo e salto com vara.",
+        "explicacao_incorreta": "Salto carpado é um tipo de movimento ou posição corporal usado em saltos, mas não é o nome de uma prova de atletismo."
+      },
+      "D": {
+        "texto": "Salto para frente, salto para trás, salto lateral e salto com vara.",
+        "explicacao_incorreta": "Salto para frente, para trás e lateral são descrições de movimento, não os nomes oficiais das provas de atletismo."
+      },
+      "E": {
+        "texto": "Salto em altura, salto sobre o cavalo, salto em distância e salto triplo.",
+        "explicacao_incorreta": "Salto sobre o cavalo (ou mesa) é uma prova da ginástica artística, não do atletismo."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O slide 'ATLETISMO (SALTOS)' lista os 'Tipos de prova de salto' como: 'salto em altura; salto com vara; salto em distância; salto triplo'."
+  },
+  {
+    "enunciado": "Quando a ginástica começou a se desenvolver no Brasil e quem foram os principais responsáveis por trazê-la ao país?",
+    "alternativas": {
+      "A": {
+        "texto": "No século XX, trazida por atletas olímpicos americanos.",
+        "explicacao_incorreta": "O texto informa que a ginástica chegou ao Brasil no século XIX e foi trazida por imigrantes europeus."
+      },
+      "B": {
+        "texto": "No século XVIII, trazida por colonizadores portugueses para treinamento militar.",
+        "explicacao_incorreta": "A chegada da ginástica ao Brasil, segundo o texto, ocorreu mais tarde, no século XIX, e por outros grupos de imigrantes."
+      },
+      "C": {
+        "texto": "No século XIX, trazida por imigrantes europeus, principalmente alemães e suíços.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Nos anos 2000, com o sucesso de Daiane dos Santos.",
+        "explicacao_incorreta": "O sucesso de Daiane dos Santos popularizou o esporte, mas a ginástica já existia no Brasil há mais de um século."
+      },
+      "E": {
+        "texto": "Em 1958, com a criação da Confederação Brasileira de Ginástica.",
+        "explicacao_incorreta": "A criação da CBG em 1958 foi um marco na organização do esporte, mas o desenvolvimento da ginástica no país começou muito antes, no século XIX."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O slide 'GINÁSTICA NO BRASIL' afirma: 'A ginástica se desenvolveu no Brasil a partir do século XIX, trazida por imigrantes europeus, principalmente alemães e suíços...'"
+  },
+  {
+    "enunciado": "Qual dos seguintes aparelhos é disputado tanto por homens quanto por mulheres na ginástica artística?",
+    "alternativas": {
+      "A": {
+        "texto": "Barras paralelas e Trave de equilíbrio.",
+        "explicacao_incorreta": "Barras paralelas é um aparelho masculino e trave de equilíbrio é feminino."
+      },
+      "B": {
+        "texto": "Cavalo com alças e Barras assimétricas.",
+        "explicacao_incorreta": "Cavalo com alças é masculino e barras assimétricas é feminino."
+      },
+      "C": {
+        "texto": "Argolas e Barra fixa.",
+        "explicacao_incorreta": "Ambos os aparelhos, argolas e barra fixa, são exclusivos da competição masculina."
+      },
+      "D": {
+        "texto": "Salto e Solo.",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Apenas o Solo.",
+        "explicacao_incorreta": "Além do solo, o salto sobre a mesa também é uma prova comum a ambos os sexos."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "Os textos e slides descrevem os aparelhos de homens e mulheres separadamente, mostrando que Salto e Solo são as duas provas realizadas por ambos os sexos."
+  },
+  {
+    "enunciado": "O que foi marcante na história da ginasta soviética Larysa Latynina, segundo o texto?",
+    "alternativas": {
+      "A": {
+        "texto": "Ela foi a primeira a obter a nota 10 em uma Olimpíada.",
+        "explicacao_incorreta": "Este feito pertence à romena Nadia Comaneci."
+      },
+      "B": {
+        "texto": "Ela foi a atleta que mais conquistou medalhas em Jogos Olímpicos por um longo período.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Ela foi a primeira campeã mundial de ginástica do Brasil.",
+        "explicacao_incorreta": "Larysa Latynina era soviética, não brasileira. A primeira campeã mundial do Brasil foi Daiane dos Santos."
+      },
+      "D": {
+        "texto": "Ela criou um movimento no solo que leva seu nome.",
+        "explicacao_incorreta": "O texto atribui a criação de movimentos que levam o próprio nome à ginasta brasileira Daiane dos Santos."
+      },
+      "E": {
+        "texto": "Ela foi a treinadora da equipe brasileira nos Jogos do Rio 2016.",
+        "explicacao_incorreta": "Larysa Latynina foi uma atleta de uma era anterior e não teve essa função. Sua fama vem de seu desempenho como competidora."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "Na seção 'Curiosidades', o texto afirma: 'Já a ginasta soviética Larysa Latynina entrou para a história como uma das atletas que mais conquistou medalhas em Jogos Olímpicos'."
+  },
+  {
+    "enunciado": "Os movimentos 'duplo twist carpado' e 'duplo twist esticado' na ginástica artística foram eternizados pela FIG e levam o nome de qual ginasta brasileira?",
+    "alternativas": {
+      "A": {
+        "texto": "Rebeca Andrade",
+        "explicacao_incorreta": "Rebeca Andrade também tem movimentos com seu nome, mas os específicos 'Dos Santos I' e 'Dos Santos II' pertencem a outra ginasta."
+      },
+      "B": {
+        "texto": "Jade Barbosa",
+        "explicacao_incorreta": "Jade Barbosa é uma grande ginasta, mas os movimentos mencionados foram criados e nomeados em homenagem a Daiane dos Santos."
+      },
+      "C": {
+        "texto": "Daiane dos Santos",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Flávia Saraiva",
+        "explicacao_incorreta": "Flávia Saraiva tem seu próprio destaque, mas os movimentos citados são a marca registrada de Daiane dos Santos."
+      },
+      "E": {
+        "texto": "Lorrane Oliveira",
+        "explicacao_incorreta": "Lorrane Oliveira é uma importante membro da equipe brasileira, mas a criadora desses movimentos icônicos foi Daiane."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto informa: '...Daiane criou dois movimentos que foram eternizados pela Federação Internacional de Ginástica (FIG) e hoje levam o seu nome: o duplo twist carpado (Dos Santos I) e o duplo twist esticado (Dos Santos II)'."
+  },
+  {
+    "enunciado": "Em qual aparelho Arthur Zanetti se especializou e conquistou o ouro olímpico em Londres 2012?",
+    "alternativas": {
+      "A": {
+        "texto": "Solo",
+        "explicacao_incorreta": "No solo, os medalhistas brasileiros mencionados para os Jogos de 2016 foram Diego Hypolito e Arthur Nory."
+      },
+      "B": {
+        "texto": "Cavalo com alças",
+        "explicacao_incorreta": "O cavalo com alças é um aparelho masculino, mas a especialidade e a medalha de ouro de Zanetti foram em outro aparelho."
+      },
+      "C": {
+        "texto": "Salto sobre a mesa",
+        "explicacao_incorreta": "O campeão brasileiro de destaque no salto é Rebeca Andrade, no feminino."
+      },
+      "D": {
+        "texto": "Barras paralelas",
+        "explicacao_incorreta": "A medalha histórica de Zanetti não foi conquistada nas barras paralelas."
+      },
+      "E": {
+        "texto": "Argolas",
+        "explicacao_incorreta": null
+      }
+    },
+    "respostaCorreta": "E",
+    "justificativa": "O texto é específico ao afirmar que em Londres 2012, 'Arthur Zanetti superou o chinês Chen Yibing e levou o ouro nas argolas'."
+  },
+  {
+    "enunciado": "Qual é a principal característica que define um esporte como 'técnico-combinatório'?",
+    "alternativas": {
+      "A": {
+        "texto": "A necessidade de combinar força e velocidade para vencer.",
+        "explicacao_incorreta": "Essa combinação é importante em muitos esportes, mas a definição de 'técnico-combinatório' foca na avaliação do movimento."
+      },
+      "B": {
+        "texto": "A execução de uma sequência de movimentos avaliada por juízes com base na dificuldade e na beleza.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "A combinação de vários esportes diferentes em uma única competição, como o triatlo.",
+        "explicacao_incorreta": "Esportes como o triatlo são chamados de 'provas combinadas', o que é diferente da classificação 'técnico-combinatório' que se refere à forma de julgamento."
+      },
+      "D": {
+        "texto": "A disputa ocorre em um ambiente que combina terra e água.",
+        "explicacao_incorreta": "O ambiente da prova não define essa classificação, que está ligada à performance e sua avaliação."
+      },
+      "E": {
+        "texto": "O uso obrigatório de equipamentos técnicos e tecnológicos.",
+        "explicacao_incorreta": "Embora muitos esportes usem tecnologia, a classificação 'técnico-combinatório' refere-se à avaliação da técnica do atleta, não ao equipamento."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "A apresentação de slides define esportes técnico-combinatórios como aqueles em que 'os atletas devem executar uma sequência de movimentos e são avaliados por uma banca de juízes. Os juízes avaliam a dificuldade da execução e a beleza dos movimentos, bem como a precisão com que são realizados'."
+  },
+  {
+    "enunciado": "Inicialmente, antes de se tornar um esporte olímpico com categorias masculina e feminina, a ginástica era praticada majoritariamente por quem?",
+    "alternativas": {
+      "A": {
+        "texto": "Apenas por crianças em escolas.",
+        "explicacao_incorreta": "A prática escolar existiu, mas o texto aponta que, em seu início competitivo, a modalidade era restrita a um gênero."
+      },
+      "B": {
+        "texto": "Somente por mulheres.",
+        "explicacao_incorreta": "O texto afirma o contrário. As mulheres só entraram nas competições olímpicas de ginástica mais tarde, em 1928."
+      },
+      "C": {
+        "texto": "Somente por homens.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Por homens e mulheres em competições mistas.",
+        "explicacao_incorreta": "As competições mistas não eram a norma; inicialmente, a prática era exclusiva de um gênero, e as categorias foram separadas posteriormente."
+      },
+      "E": {
+        "texto": "Apenas por militares em treinamento.",
+        "explicacao_incorreta": "O treinamento militar foi um dos usos da ginástica, mas como prática esportiva, o texto indica que era restrita aos homens no começo."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Um dos slides sobre ginástica artística diz: 'Inicialmente, a ginástica era praticada somente por homens. Atualmente, essa modalidade está presente em ambas as categorias (masculina e feminina)'."
+  },
+  {
+    "enunciado": "Qual das seguintes provas de atletismo é considerada uma corrida de meio-fundo?",
+    "alternativas": {
+      "A": {
+        "texto": "100 metros rasos",
+        "explicacao_incorreta": "Os 100 metros rasos são a principal prova de velocidade, não de meio-fundo."
+      },
+      "B": {
+        "texto": "Maratona (42,195 km)",
+        "explicacao_incorreta": "A maratona é uma prova de fundo (longa distância), realizada na rua."
+      },
+      "C": {
+        "texto": "Revezamento 4x100 metros",
+        "explicacao_incorreta": "O revezamento 4x100 metros é uma prova de velocidade em equipe."
+      },
+      "D": {
+        "texto": "1.500 metros",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "110 metros com barreiras",
+        "explicacao_incorreta": "Esta é uma prova de velocidade com barreiras, não de meio-fundo."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O slide 'ATLETISMO (CORRIDAS)' lista as 'Corridas de meio-fundo' como: 800 m, 1.500 m, 5.000 m, 10.000 m e 3.000 m com obstáculos. Portanto, 1.500 metros se encaixa nessa categoria."
+  },
+  {
+    "enunciado": "No aparelho masculino 'barra fixa', qual é a característica principal do movimento exigido do ginasta?",
+    "alternativas": {
+      "A": {
+        "texto": "O movimento deve ser lento e focado em poses de força estática.",
+        "explicacao_incorreta": "Poses de força estática são características das argolas. Na barra fixa, o movimento é dinâmico."
+      },
+      "B": {
+        "texto": "O movimento deve ser contínuo, incluindo giros e mortais.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "O ginasta deve se apoiar em duas barras, não em uma.",
+        "explicacao_incorreta": "O aparelho com duas barras é o de 'barras paralelas'. A barra fixa, como o nome diz, é única."
+      },
+      "D": {
+        "texto": "O ginasta precisa usar alças para se segurar na barra.",
+        "explicacao_incorreta": "As alças são características do 'cavalo com alças'. Na barra fixa, o ginasta segura diretamente na barra."
+      },
+      "E": {
+        "texto": "O objetivo é saltar o mais longe possível a partir da barra.",
+        "explicacao_incorreta": "O objetivo é realizar uma série de movimentos acrobáticos na barra, finalizando com uma saída controlada, não saltar em distância."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "A descrição do aparelho 'Barra fixa' no texto informa: 'as apresentações são feitas numa única barra a 2,8m do chão. O movimento deve ser contínuo, incluindo giros e mortais'."
+  },
+  {
+    "enunciado": "Qual é o objetivo principal no aparelho 'Salto' da ginástica artística?",
+    "alternativas": {
+      "A": {
+        "texto": "Saltar o mais alto possível, sem se apoiar em nada.",
+        "explicacao_incorreta": "O salto na ginástica artística envolve o apoio das mãos em um aparelho, a mesa de salto."
+      },
+      "B": {
+        "texto": "Apoiar-se em uma pequena trave (mesa) para tomar impulso e realizar uma acrobacia no ar.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Correr e saltar sobre uma barra horizontal sem derrubá-la.",
+        "explicacao_incorreta": "Isso descreve o salto em altura, uma modalidade do atletismo."
+      },
+      "D": {
+        "texto": "Dar um salto mortal para trás partindo de uma posição parada.",
+        "explicacao_incorreta": "A prova de salto na ginástica envolve uma corrida para ganhar velocidade antes do salto."
+      },
+      "E": {
+        "texto": "Saltar de uma plataforma elevada e cair em uma piscina.",
+        "explicacao_incorreta": "Isso descreve os saltos ornamentais, um esporte aquático."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto descreve o 'Salto' da seguinte forma: 'o objetivo é saltar apoiando-se numa pequena trave recoberta de couro [a mesa]. Um pequeno trampolim fixado no chão ajuda o ginasta a tomar impulso'."
+  },
+  {
+    "enunciado": "No atletismo antigo, qual era a principal função da parte de ferro afiada na ponta dos dardos?",
+    "alternativas": {
+      "A": {
+        "texto": "Aumentar o peso do dardo para que ele voasse mais longe.",
+        "explicacao_incorreta": "O peso extra na ponta poderia desequilibrar o dardo. A função principal era outra, relacionada à medição."
+      },
+      "B": {
+        "texto": "Fazer um barulho característico ao atingir o chão.",
+        "explicacao_incorreta": "A função da ponta de ferro não era sonora, mas sim prática para a competição."
+      },
+      "C": {
+        "texto": "Auxiliar na perfuração do solo para facilitar a medição da distância.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Ser usada como arma em caso de ataque durante os jogos.",
+        "explicacao_incorreta": "Embora o dardo seja uma arma, no contexto esportivo sua ponta tinha uma finalidade competitiva e de medição."
+      },
+      "E": {
+        "texto": "Melhorar a aerodinâmica do dardo durante o voo.",
+        "explicacao_incorreta": "Embora a forma da ponta influencie a aerodinâmica, sua função primordial descrita no texto era marcar o local da queda para medição."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto sobre 'Lançamentos' explica que os dardos continham 'uma parte de ferro afiada em sua ponta, isto auxiliava a lança na perfuração do solo, dessa forma, podendo ser feita a medição da distância alcançada no lançamento'."
+  },
+  {
+    "enunciado": "De acordo com o texto, quais foram os três atletas brasileiros que subiram ao pódio na ginástica artística nos Jogos Olímpicos do Rio 2016?",
+    "alternativas": {
+      "A": {
+        "texto": "Daiane dos Santos, Arthur Zanetti e Rebeca Andrade.",
+        "explicacao_incorreta": "Daiane dos Santos não competiu em 2016 e Rebeca Andrade, embora tenha se destacado, não medalhou nessa edição. O pódio foi inteiramente masculino."
+      },
+      "B": {
+        "texto": "Diego Hypolito, Arthur Nory e Arthur Zanetti.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Arthur Nory, Jade Barbosa e Flávia Saraiva.",
+        "explicacao_incorreta": "Jade Barbosa e Flávia Saraiva tiveram uma ótima participação, mas os medalhistas individuais daquela edição foram os ginastas masculinos citados na alternativa correta."
+      },
+      "D": {
+        "texto": "Apenas Arthur Zanetti e Diego Hypolito.",
+        "explicacao_incorreta": "Além de Zanetti e Hypolito, Arthur Nory também conquistou uma medalha, totalizando três pódios para o Brasil."
+      },
+      "E": {
+        "texto": "Rebeca Andrade, Diego Hypolito e Arthur Nory.",
+        "explicacao_incorreta": "Rebeca Andrade se tornaria medalhista na edição seguinte, em Tóquio. No Rio 2016, a terceira medalha foi de Arthur Zanetti."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "No final do texto sobre a ginástica, é afirmado: 'Mas foi na edição do Rio 2016, que os brasileiros conquistaram a maior número de pódios... No solo, Diego Hypolito levou a prata e Arthur Nory, o bronze. Nas argolas, o campeão olímpico Zanetti garantiu a prata'."
+  },
+  {
+    "enunciado": "Qual dos aparelhos abaixo, exclusivo da ginástica artística masculina, exige movimentos de suporte, apoio, giro e balanço em duas barras?",
+    "alternativas": {
+      "A": {
+        "texto": "Barra fixa",
+        "explicacao_incorreta": "A barra fixa é uma única barra, não duas."
+      },
+      "B": {
+        "texto": "Argolas",
+        "explicacao_incorreta": "As argolas são dois anéis suspensos, e a ênfase é em movimentos de força e sustentação, não em balanços sobre barras."
+      },
+      "C": {
+        "texto": "Cavalo com alças",
+        "explicacao_incorreta": "O cavalo com alças é um bloco com alças, onde os movimentos são circulares com apoio das mãos."
+      },
+      "D": {
+        "texto": "Barras paralelas",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Barras assimétricas",
+        "explicacao_incorreta": "As barras assimétricas são um aparelho feminino, com duas barras em alturas diferentes."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "A descrição do aparelho 'Barras paralelas' no texto diz: 'as apresentações são feitas em duas barras paralelas. São exigidos movimentos de suporte, apoio, giro e balanço'."
+  },
+  {
+    "enunciado": "Nas provas de atletismo, a 'Marcha Atlética' se diferencia da corrida comum por uma regra fundamental. Qual das seguintes opções melhor descreve essa diferença?",
+    "alternativas": {
+      "A": {
+        "texto": "Na marcha, é proibido ultrapassar os adversários.",
+        "explicacao_incorreta": "A ultrapassagem é permitida e faz parte da competição; a diferença está na técnica do movimento."
+      },
+      "B": {
+        "texto": "Os atletas devem manter sempre um pé em contato com o solo.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "A marcha é sempre mais curta que as corridas, com no máximo 1 km.",
+        "explicacao_incorreta": "As provas de marcha atlética são longas, geralmente de 20 km ou 50 km, muito mais longas que muitas corridas."
+      },
+      "D": {
+        "texto": "Os atletas devem marchar segurando um bastão.",
+        "explicacao_incorreta": "O uso de bastão é característico das corridas de revezamento, não da marcha atlética."
+      },
+      "E": {
+        "texto": "Na marcha, os atletas competem em duplas.",
+        "explicacao_incorreta": "A marcha atlética é uma prova individual."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "Embora o texto fornecido não detalhe as regras da Marcha Atlética, a questão se baseia no conhecimento geral da disciplina. A principal regra da Marcha Atlética, que a distingue da corrida, é a obrigatoriedade de manter contato permanente com o solo com pelo menos um dos pés, evitando a 'fase de voo' (ambos os pés no ar) que caracteriza a corrida."
+  },
+  {
+    "enunciado": "Qual o nome da prova combinada do atletismo que envolve múltiplos eventos de corrida, saltos e lançamentos?",
+    "alternativas": {
+      "A": {
+        "texto": "Revezamento Misto",
+        "explicacao_incorreta": "Revezamento é uma prova de corrida em equipe, não uma combinação de diferentes modalidades."
+      },
+      "B": {
+        "texto": "Maratona",
+        "explicacao_incorreta": "Maratona é uma prova única de corrida de longa distância."
+      },
+      "C": {
+        "texto": "Combinada (Decatlo/Heptatlo)",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Pentatlo Moderno",
+        "explicacao_incorreta": "O Pentatlo Moderno é outro esporte, que combina esgrima, natação, hipismo, tiro e corrida, diferente das provas combinadas do atletismo."
+      },
+      "E": {
+        "texto": "Salto Triplo",
+        "explicacao_incorreta": "Salto Triplo é uma prova única de salto em distância."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O slide 'ATLETISMO (PROVAS)' lista as provas oficiais do atletismo moderno e inclui a categoria 'Combinada', que se refere ao Decatlo (para homens) e Heptatlo (para mulheres)."
+  },
+  {
+    "enunciado": "Qual o principal motivo para o Atletismo ter surgido, segundo o texto, relacionado às necessidades da humanidade desde seu início?",
+    "alternativas": {
+      "A": {
+        "texto": "A necessidade de criar entretenimento para os reis e rainhas.",
+        "explicacao_incorreta": "O entretenimento foi uma consequência, mas a motivação original descrita é mais fundamental e ligada à sobrevivência e competição."
+      },
+      "B": {
+        "texto": "O desejo de competição e a necessidade de desenvolver habilidades como correr, saltar e lançar para se alimentar.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "A obrigação de prestar homenagens religiosas através de sacrifícios físicos.",
+        "explicacao_incorreta": "Homenagens aos deuses eram um costume, mas a motivação primordial, segundo o início do texto, era ligada a instintos humanos básicos de competição e sobrevivência."
+      },
+      "D": {
+        "texto": "A busca pela perfeição estética do corpo humano.",
+        "explicacao_incorreta": "A busca pela perfeição física é mais associada à ginástica na Grécia Antiga. A origem do atletismo é ligada a necessidades mais práticas e competitivas."
+      },
+      "E": {
+        "texto": "A necessidade de viajar longas distâncias rapidamente.",
+        "explicacao_incorreta": "Embora a corrida seja útil para deslocamento, o texto foca na competição e no desenvolvimento de habilidades para a subsistência (caça, etc.) como motivação."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto sobre 'Onde surgiu o Atletismo' afirma: 'Desde o início da existência da humanidade, o homem é motivado pelo desejo de competição, correr, saltar, lançar, com isso, diversas modalidades com o intuito de alimentar essa necessidade foram desenvolvidas, uma delas é o Atletismo'."
+  },
+  {
+    "enunciado": "Em qual aparelho as ginastas mulheres realizam sua apresentação em duas barras paralelas de alturas diferentes?",
+    "alternativas": {
+      "A": {
+        "texto": "Barras paralelas",
+        "explicacao_incorreta": "O nome 'barras paralelas' refere-se ao aparelho masculino, onde as barras estão na mesma altura."
+      },
+      "B": {
+        "texto": "Trave de equilíbrio",
+        "explicacao_incorreta": "A trave de equilíbrio é uma única viga, não duas barras."
+      },
+      "C": {
+        "texto": "Barra fixa",
+        "explicacao_incorreta": "A barra fixa é um aparelho masculino que consiste em uma única barra."
+      },
+      "D": {
+        "texto": "Barras assimétricas",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Cavalo com alças",
+        "explicacao_incorreta": "O cavalo com alças é um aparelho masculino, com formato diferente."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto descreve o aparelho feminino 'Barras Assimétricas' como uma apresentação 'em duas barras paralelas de alturas diferentes'."
+  },
+  {
+    "enunciado": "O aparelho 'Argolas' é conhecido por exigir principalmente qual capacidade física dos ginastas?",
+    "alternativas": {
+      "A": {
+        "texto": "Agilidade e velocidade",
+        "explicacao_incorreta": "Agilidade e velocidade são mais importantes em provas como o solo e o salto. As argolas demandam outra capacidade."
+      },
+      "B": {
+        "texto": "Flexibilidade extrema",
+        "explicacao_incorreta": "Embora a flexibilidade seja importante na ginástica, as argolas são famosas pela exigência de uma capacidade física diferente."
+      },
+      "C": {
+        "texto": "Equilíbrio sobre uma base pequena",
+        "explicacao_incorreta": "O equilíbrio é fundamental na trave e no cavalo com alças. Nas argolas, o desafio é a instabilidade e a força."
+      },
+      "D": {
+        "texto": "Força e concentração",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Resistência cardiovascular",
+        "explicacao_incorreta": "A série nas argolas é curta e intensa, exigindo força muscular e não resistência de longa duração."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "A descrição do aparelho 'Argolas' no texto diz que é um 'aparelho que exige força e concentração'."
+  },
+  {
+    "enunciado": "Segundo o texto, Friedrich Ludwig Christoph Jahn, além de criar a primeira escola de ginástica, também criou quais aparelhos?",
+    "alternativas": {
+      "A": {
+        "texto": "Argolas, solo e o trampolim.",
+        "explicacao_incorreta": "O texto não atribui a criação das argolas ou do solo a Jahn, e o trampolim é usado como auxílio no salto."
+      },
+      "B": {
+        "texto": "Cavalo com alças, trave, barras paralelas e horizontais.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Apenas o cavalo com alças.",
+        "explicacao_incorreta": "O texto credita a ele a criação de múltiplos aparelhos, não apenas um."
+      },
+      "D": {
+        "texto": "A mesa de salto e as barras assimétricas.",
+        "explicacao_incorreta": "A mesa de salto é uma evolução do 'cavalo', e as barras assimétricas são um aparelho feminino. A lista no texto é mais específica aos aparelhos clássicos."
+      },
+      "E": {
+        "texto": "Todos os aparelhos da ginástica moderna.",
+        "explicacao_incorreta": "Ele criou alguns dos aparelhos fundamentais, mas a ginástica continuou a evoluir após ele."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto sobre a história da ginástica afirma que Jahn, 'além de aperfeiçoar a modalidade também criou alguns saltos e os aparelhos cavalo com alças, trave, barras paralelas e horizontais'."
+  },
+  {
+    "enunciado": "Na regra de revezamento 4x100m, como deve ser a empunhadura do bastão pelos corredores dos trechos 1, 2, 3 e 4?",
+    "alternativas": {
+      "A": {
+        "texto": "Todos os corredores devem segurar o bastão com a mão direita.",
+        "explicacao_incorreta": "A regra prevê uma alternância de mãos para facilitar a passagem do bastão."
+      },
+      "B": {
+        "texto": "Todos os corredores devem segurar o bastão com a mão esquerda.",
+        "explicacao_incorreta": "Há uma alternância de mãos para otimizar a troca e evitar que os corredores se atrapalhem."
+      },
+      "C": {
+        "texto": "A escolha da mão é livre para cada corredor.",
+        "explicacao_incorreta": "Existe uma técnica e uma regra padrão para a empunhadura do bastão para tornar a passagem mais eficiente e segura."
+      },
+      "D": {
+        "texto": "Corredores 1 e 3 com a mão direita; corredores 2 e 4 com a mão esquerda.",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Corredores 1 e 3 com a mão esquerda; corredores 2 e 4 com a mão direita.",
+        "explicacao_incorreta": "A ordem correta é o oposto. O primeiro corredor, que corre na curva, geralmente segura com a direita para facilitar a entrega ao segundo, que recebe com a esquerda."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O slide sobre a corrida de revezamento especifica: 'Os corredores dos trechos 1 e 3 devem segurar o bastão na mão direita, enquanto os dos trechos 2 e 4, na mão esquerda'."
+  },
+  {
+    "enunciado": "Qual o período de tempo que as ginastas mulheres têm para executar seus movimentos no solo, de acordo com o slide de provas?",
+    "alternativas": {
+      "A": {
+        "texto": "Exatamente 60 segundos.",
+        "explicacao_incorreta": "O tempo não é fixo em 60 segundos, mas sim dentro de um intervalo."
+      },
+      "B": {
+        "texto": "Entre 50 e 70 segundos.",
+        "explicacao_incorreta": "Este é o intervalo de tempo para os homens. As mulheres têm um tempo maior."
+      },
+      "C": {
+        "texto": "Entre 70 e 90 segundos.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Até 2 minutos (120 segundos).",
+        "explicacao_incorreta": "Este tempo é excessivo; o limite máximo é de 90 segundos."
+      },
+      "E": {
+        "texto": "Não há limite de tempo.",
+        "explicacao_incorreta": "Há um limite de tempo claro para a apresentação no solo, e ultrapassá-lo acarreta em penalidades."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O slide 'GINÁSTICA ARTÍSTICA (PROVAS)' afirma: '...enquanto as mulheres têm entre 70 e 90 segundos'."
+  },
+  {
+    "enunciado": "O que acontece com a pontuação de um ginasta se ele cometer um erro como desequilíbrio ao aterrissar no salto ou no solo?",
+    "alternativas": {
+      "A": {
+        "texto": "A pontuação não muda, pois apenas a dificuldade é avaliada.",
+        "explicacao_incorreta": "A execução é um componente crucial da nota. Erros como desequilíbrio resultam em dedução de pontos."
+      },
+      "B": {
+        "texto": "O ginasta é imediatamente desclassificado da competição.",
+        "explicacao_incorreta": "A desclassificação ocorre por infrações graves. Pequenos erros de execução resultam em perda de pontos, não em desclassificação."
+      },
+      "C": {
+        "texto": "A pontuação diminui.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "O ginasta ganha uma segunda chance para repetir o movimento.",
+        "explicacao_incorreta": "Na ginástica artística, não há segundas chances para corrigir um erro durante a execução de uma série; o erro impacta diretamente a nota final."
+      },
+      "E": {
+        "texto": "A pontuação aumenta se o ginasta conseguir se recuperar rapidamente.",
+        "explicacao_incorreta": "Não há bônus por recuperação. O erro inicial já gera uma dedução na nota de execução."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O mesmo slide que trata do tempo de prova explica: 'A pontuação diminui se os ginastas cometem erros, como desequilíbrio na hora de cravar o salto no solo'."
+  },
+  {
+    "enunciado": "O atletismo possui mais de 40 modalidades, sendo 28 olímpicas. Segundo o texto, o que diferencia essas modalidades entre si?",
+    "alternativas": {
+      "A": {
+        "texto": "Apenas o país de origem de cada modalidade.",
+        "explicacao_incorreta": "A origem não é o critério de diferenciação entre as provas, mas sim suas características técnicas."
+      },
+      "B": {
+        "texto": "A popularidade de cada prova entre os espectadores.",
+        "explicacao_incorreta": "A popularidade pode variar, mas não é o que define tecnicamente a diferença entre as modalidades."
+      },
+      "C": {
+        "texto": "O tamanho dos percursos e os equipamentos utilizados.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "A quantidade de atletas permitidos em cada prova.",
+        "explicacao_incorreta": "O número de atletas é uma regra de competição, mas a natureza da prova (percurso, equipamento) é o que a define e a diferencia das outras."
+      },
+      "E": {
+        "texto": "O prêmio em dinheiro para o vencedor.",
+        "explicacao_incorreta": "A premiação não é um critério técnico para diferenciar as modalidades."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O slide 'ATLETISMO (PROVAS)' afirma: 'Essas modalidades se diferenciam, por exemplo, pelo tamanho dos percursos e equipamentos utilizados'."
+  },
+  {
+    "enunciado": "Qual dos nomes abaixo a Ginástica Artística já recebeu no passado?",
+    "alternativas": {
+      "A": {
+        "texto": "Acrobacias de solo.",
+        "explicacao_incorreta": "Acrobacias de solo são uma parte da ginástica, mas não um nome antigo para o esporte como um todo."
+      },
+      "B": {
+        "texto": "Ginástica desportiva e ginástica de aparelhos.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Esporte acrobático e tumbling.",
+        "explicacao_incorreta": "Ginástica acrobática e tumbling são disciplinas da ginástica, mas diferentes da ginástica artística."
+      },
+      "D": {
+        "texto": "Balé atlético.",
+        "explicacao_incorreta": "Embora tenha elementos de dança, nunca foi formalmente chamada de 'balé atlético'."
+      },
+      "E": {
+        "texto": "Calistenia olímpica.",
+        "explicacao_incorreta": "Calistenia se refere a exercícios com o peso do corpo, que são a base da ginástica, mas não foi um nome oficial da modalidade."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto sobre ginástica informa: 'No passado, já foi chamada de ginástica desportiva e de ginástica de aparelhos'."
+  },
+  {
+    "enunciado": "Qual a sigla comumente usada para se referir à Ginástica Artística em circuitos esportivos internacionais?",
+    "alternativas": {
+      "A": {
+        "texto": "GO (Ginástica Olímpica)",
+        "explicacao_incorreta": "Embora seja chamada de ginástica olímpica, a sigla internacionalmente usada é outra."
+      },
+      "B": {
+        "texto": "ART",
+        "explicacao_incorreta": "Esta sigla não é a padrão para se referir à modalidade."
+      },
+      "C": {
+        "texto": "FIG (Federação Internacional de Ginástica)",
+        "explicacao_incorreta": "FIG é a sigla da entidade que governa o esporte, não do esporte em si."
+      },
+      "D": {
+        "texto": "GA (Ginástica Artística)",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "CBG (Confederação Brasileira de Ginástica)",
+        "explicacao_incorreta": "CBG é a sigla da entidade nacional do Brasil, não a sigla internacional da modalidade."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto sobre os nomes da ginástica menciona: 'Em circuitos esportivos internacionais, é comum ouvir atletas, técnicos e até leigos usando simplesmente as iniciais GA - isto é, ginástica artística'."
+  },
+  {
+    "enunciado": "No atletismo antigo, como era chamada a corrida disputada em duas voltas na pista?",
+    "alternativas": {
+      "A": {
+        "texto": "Dólico",
+        "explicacao_incorreta": "Dólico era o nome da corrida mais longa, com 12 voltas."
+      },
+      "B": {
+        "texto": "Stadion",
+        "explicacao_incorreta": "Stadion era a corrida de uma única volta na pista."
+      },
+      "C": {
+        "texto": "Hoplitódromo",
+        "explicacao_incorreta": "Esta era uma corrida onde os atletas competiam usando armadura de soldado (hoplita), uma modalidade diferente."
+      },
+      "D": {
+        "texto": "Diualo",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Maratona",
+        "explicacao_incorreta": "Maratona é uma corrida de longa distância com outra origem e distância."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto sobre 'A corrida' diz: 'Inicialmente, a corrida era disputada em duas voltas na pista, eles nomearam essa modalidade de diualo'."
+  },
+  {
+    "enunciado": "Em que ano as mulheres passaram a competir na ginástica artística nos Jogos Olímpicos?",
+    "alternativas": {
+      "A": {
+        "texto": "Atenas 1896",
+        "explicacao_incorreta": "Em 1896, apenas homens competiram na ginástica. A participação feminina começou depois."
+      },
+      "B": {
+        "texto": "Roma 1960",
+        "explicacao_incorreta": "Neste ano, Larysa Latynina conquistou sua última medalha. As mulheres já competiam há décadas."
+      },
+      "C": {
+        "texto": "Amsterdã 1928",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Montreal 1976",
+        "explicacao_incorreta": "Em 1976, Nadia Comaneci fez história, mas as mulheres já competiam desde 1928."
+      },
+      "E": {
+        "texto": "Londres 2012",
+        "explicacao_incorreta": "Neste ano, a competição feminina já estava totalmente consolidada, com estrelas como as americanas e russas."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto de história da ginástica informa: 'Em Amsterdã 1928, as mulheres também passaram a competir, participando de uma única prova por equipes'."
+  },
+  {
+    "enunciado": "O tablado do solo na ginástica artística possui uma estrutura com molas e espuma. Qual a dimensão desse tablado?",
+    "alternativas": {
+      "A": {
+        "texto": "10x10 metros",
+        "explicacao_incorreta": "A dimensão correta é um pouco maior, de 12 metros de lado."
+      },
+      "B": {
+        "texto": "Um retângulo de 15x10 metros",
+        "explicacao_incorreta": "O tablado é quadrado, não retangular."
+      },
+      "C": {
+        "texto": "Um quadrado de 12x12 metros",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Um círculo com 14 metros de diâmetro",
+        "explicacao_incorreta": "A área de apresentação do solo é quadrada."
+      },
+      "E": {
+        "texto": "Um quadrado de 8x8 metros",
+        "explicacao_incorreta": "A área de competição é maior, com 12 metros de lado, para permitir a execução de sequências acrobáticas longas."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Na descrição do aparelho 'Solo', o texto especifica: 'série de exercícios realizada sobre um tablado quadrado de 12 metros montado sobre uma estrutura com molas e espuma'."
+  },
+  {
+    "enunciado": "Qual dos aparelhos da ginástica masculina exige que os atletas evoluam sobre uma trave com alças laterais, realizando movimentos fluentes e contínuos?",
+    "alternativas": {
+      "A": {
+        "texto": "Barra fixa",
+        "explicacao_incorreta": "A barra fixa não possui alças e os movimentos são de suspensão e giros."
+      },
+      "B": {
+        "texto": "Argolas",
+        "explicacao_incorreta": "As argolas são suspensas e não formam uma 'trave'."
+      },
+      "C": {
+        "texto": "Barras paralelas",
+        "explicacao_incorreta": "As barras paralelas não possuem alças; o ginasta se apoia diretamente nas barras."
+      },
+      "D": {
+        "texto": "Salto",
+        "explicacao_incorreta": "O salto utiliza uma mesa para apoio rápido, não para uma série de movimentos contínuos sobre ela."
+      },
+      "E": {
+        "texto": "Cavalo com alças",
+        "explicacao_incorreta": null
+      }
+    },
+    "respostaCorreta": "E",
+    "justificativa": "A descrição do 'Cavalo com alças' é: 'os atletas evoluem sobre uma trave com alças laterais. São exigidos movimentos fluentes e contínuos...'"
+  },
+  {
+    "enunciado": "Quando foi criada a Confederação Brasileira de Ginástica (CBG)?",
+    "alternativas": {
+      "A": {
+        "texto": "No século XIX",
+        "explicacao_incorreta": "No século XIX, a ginástica chegou ao Brasil, mas a confederação que a organiza foi criada no século seguinte."
+      },
+      "B": {
+        "texto": "Em 1896",
+        "explicacao_incorreta": "Esta data marca o início dos Jogos Olímpicos modernos, não a fundação da CBG."
+      },
+      "C": {
+        "texto": "Em 2003",
+        "explicacao_incorreta": "Em 2003, Daiane dos Santos se tornou campeã mundial, um feito que ocorreu sob a organização da CBG, já existente."
+      },
+      "D": {
+        "texto": "Em 1958",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Nos anos 1980",
+        "explicacao_incorreta": "Nos anos 1980, o Brasil começou a evoluir tecnicamente com a chegada de técnicos estrangeiros, mas a CBG já havia sido fundada."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O slide 'GINÁSTICA NO BRASIL' afirma: 'Em 1958 foi criada a Confederação Brasileira de Ginástica (CBG), organizando o esporte no país'."
+  },
+  {
+    "enunciado": "Qual é a distância oficial de uma prova de Maratona no atletismo?",
+    "alternativas": {
+      "A": {
+        "texto": "21 km",
+        "explicacao_incorreta": "21 km (ou mais precisamente 21.0975 km) é a distância da meia maratona."
+      },
+      "B": {
+        "texto": "10.000 metros",
+        "explicacao_incorreta": "10.000 metros é uma prova de fundo disputada na pista."
+      },
+      "C": {
+        "texto": "50 km",
+        "explicacao_incorreta": "50 km é uma distância de prova da marcha atlética, não da maratona."
+      },
+      "D": {
+        "texto": "42,195 km",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "3.000 metros com obstáculos",
+        "explicacao_incorreta": "Esta é uma prova de meio-fundo disputada na pista."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O slide 'ATLETISMO (CORRIDAS)', na seção 'CORRIDAS DE RUA', especifica a distância da 'Maratona: 42,195 km'."
+  },
+  {
+    "enunciado": "No salto triplo, o atleta realiza uma sequência de movimentos antes do salto final na caixa de areia. Qual alternativa descreve essa sequência?",
+    "alternativas": {
+      "A": {
+        "texto": "Uma corrida e um único salto longo.",
+        "explicacao_incorreta": "Isso descreve o salto em distância, não o salto triplo."
+      },
+      "B": {
+        "texto": "Um salto, uma corrida e outro salto.",
+        "explicacao_incorreta": "A sequência de movimentos é diferente e contínua após a corrida inicial."
+      },
+      "C": {
+        "texto": "Uma corrida seguida por um pulo (hop), um passo (step) e um salto (jump).",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Três saltos consecutivos com os dois pés juntos.",
+        "explicacao_incorreta": "Os saltos são alternados e não com os pés juntos. A técnica é específica."
+      },
+      "E": {
+        "texto": "Uma corrida, um salto mortal e a aterrissagem.",
+        "explicacao_incorreta": "Saltos mortais não fazem parte da técnica do salto triplo no atletismo."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Embora o texto fornecido apenas liste o 'salto triplo', a questão se baseia no conhecimento fundamental da modalidade. A técnica do salto triplo consiste em uma corrida de aproximação seguida por três fases contínuas: um primeiro salto (hop) onde o atleta aterrissa com o mesmo pé que impulsionou, um segundo salto (step) onde aterrissa com o pé oposto, e o salto final (jump) na caixa de areia."
+  },
+  {
+    "enunciado": "Qual a principal função do trampolim fixado no chão no aparelho Salto da Ginástica Artística?",
+    "alternativas": {
+      "A": {
+        "texto": "Servir como ponto de partida da corrida.",
+        "explicacao_incorreta": "O ponto de partida é o início da pista de corrida; o trampolim é usado no final dela."
+      },
+      "B": {
+        "texto": "Marcar o local exato onde o ginasta deve aterrissar.",
+        "explicacao_incorreta": "O local de aterrissagem é um colchão após a mesa de salto; o trampolim fica antes da mesa."
+      },
+      "C": {
+        "texto": "Ajudar o ginasta a tomar impulso para o salto sobre a mesa.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Amortecer a queda do ginasta após a acrobacia.",
+        "explicacao_incorreta": "O amortecimento da queda é feito pelos colchões (área de aterrissagem), não pelo trampolim."
+      },
+      "E": {
+        "texto": "Medir a altura do salto do ginasta.",
+        "explicacao_incorreta": "O trampolim é um equipamento de propulsão, não de medição."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Na descrição do aparelho 'Salto', o texto afirma: 'Um pequeno trampolim fixado no chão ajuda o ginasta a tomar impulso'."
+  },
+  {
+    "enunciado": "O que marcou a história de Nadia Comaneci e a tornou uma das maiores atletas do século XX?",
+    "alternativas": {
+      "A": {
+        "texto": "O grande número de medalhas conquistadas, superando todos os atletas.",
+        "explicacao_incorreta": "A atleta famosa pelo recorde de medalhas por um longo tempo foi Larysa Latynina. O marco de Comaneci foi outro."
+      },
+      "B": {
+        "texto": "Ser a primeira ginasta a receber uma nota perfeita de 10 em uma competição olímpica.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Ser a primeira campeã olímpica de origem brasileira.",
+        "explicacao_incorreta": "Nadia Comaneci é romena. A primeira campeã olímpica brasileira foi Rebeca Andrade."
+      },
+      "D": {
+        "texto": "Ter inventado o movimento 'duplo twist carpado'.",
+        "explicacao_incorreta": "Este movimento é uma criação da brasileira Daiane dos Santos."
+      },
+      "E": {
+        "texto": "Ser a ginasta mais velha a ganhar uma medalha de ouro.",
+        "explicacao_incorreta": "Pelo contrário, o texto menciona que ela foi a 'mais jovem ginasta a ganhar medalha' naquela edição."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O slide sobre Nadia Comaneci afirma que ela 'entrou para a história ao ser a primeira a receber uma nota perfeita de 10 em uma competição olímpica'."
+  },
+  {
+    "enunciado": "Qual dos seguintes não é um tipo de prova oficial do atletismo moderno listado no material?",
+    "alternativas": {
+      "A": {
+        "texto": "Corridas (rasas, com barreiras, com obstáculos)",
+        "explicacao_incorreta": "As corridas são uma das principais categorias de provas do atletismo."
+      },
+      "B": {
+        "texto": "Revezamentos",
+        "explicacao_incorreta": "Os revezamentos são listados como uma das provas oficiais."
+      },
+      "C": {
+        "texto": "Arremesso e Lançamentos",
+        "explicacao_incorreta": "Arremesso (de peso) e Lançamentos (de disco, dardo, martelo) são categorias clássicas do atletismo de campo."
+      },
+      "D": {
+        "texto": "Natação Sincronizada",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Saltos",
+        "explicacao_incorreta": "Os saltos são uma das categorias de provas oficiais do atletismo."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O slide 'ATLETISMO (PROVAS)' lista as provas oficiais, que incluem Corridas, Marcha atlética, Revezamentos, Saltos, Arremesso e Lançamentos, e Combinada. Natação Sincronizada é um esporte aquático e não faz parte do atletismo."
+  },
+  {
+    "enunciado": "Qual a principal diferença entre as corridas de velocidade e as de meio-fundo?",
+    "alternativas": {
+      "A": {
+        "texto": "As corridas de velocidade são em equipe e as de meio-fundo são individuais.",
+        "explicacao_incorreta": "Tanto as provas de velocidade (ex: 100m) quanto as de meio-fundo (ex: 1500m) são majoritariamente individuais."
+      },
+      "B": {
+        "texto": "As corridas de velocidade sempre têm barreiras, e as de meio-fundo nunca têm.",
+        "explicacao_incorreta": "Existem corridas de velocidade sem barreiras (100m rasos) e provas de meio-fundo com obstáculos (3000m com obstáculos)."
+      },
+      "C": {
+        "texto": "A distância percorrida; as de velocidade são curtas (até 400m) e as de meio-fundo são mais longas (a partir de 800m).",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "As corridas de velocidade ocorrem na rua e as de meio-fundo na pista.",
+        "explicacao_incorreta": "Ambas as categorias de corrida mencionadas são disputadas na pista de atletismo."
+      },
+      "E": {
+        "texto": "Na velocidade, os atletas largam de pé, e no meio-fundo, largam agachados nos blocos de partida.",
+        "explicacao_incorreta": "É o contrário. Nas provas de velocidade (tiro curto), os atletas usam os blocos de partida para uma explosão inicial. Em provas mais longas, a largada é feita em pé."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O slide 'ATLETISMO (CORRIDAS)' classifica as 'Corridas de velocidade' como 100m, 200m e 400m, e as 'Corridas de meio-fundo' como 800m, 1.500m, 5.000m, etc. A principal diferença é a distância."
+  },
+  {
+    "enunciado": "O que acontecia na prova de salto do atletismo antigo se os pés do atleta tocassem a linha que separava a pista do local de queda?",
+    "alternativas": {
+      "A": {
+        "texto": "O atleta ganhava pontos de bônus pela precisão.",
+        "explicacao_incorreta": "Tocar a linha é considerado uma falta, resultando na invalidação do salto."
+      },
+      "B": {
+        "texto": "O salto era considerado inválido (queimado).",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "A distância do salto era medida a partir da linha, não importando o toque.",
+        "explicacao_incorreta": "O toque na linha invalida a tentativa, portanto a medição não é realizada."
+      },
+      "D": {
+        "texto": "O atleta recebia uma advertência, mas o salto era válido.",
+        "explicacao_incorreta": "Nos saltos em distância, o toque na linha de falta invalida o salto imediatamente, não resultando apenas em advertência."
+      },
+      "E": {
+        "texto": "O atleta poderia repetir o salto imediatamente.",
+        "explicacao_incorreta": "O salto é invalidado e conta como uma das tentativas do atleta. Ele não pode repetir a tentativa queimada."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto sobre 'Saltos' no atletismo antigo menciona que os atletas deveriam 'saltar de modo que seus pés não tocassem a linha que separava a pista'. Essa regra, de não tocar a linha, é a base para a validação do salto. Tocar a linha, portanto, invalidaria o salto."
+  },
+  {
+    "enunciado": "A partir de que década o Brasil começou a evoluir tecnicamente na ginástica e a conquistar destaque internacional?",
+    "alternativas": {
+      "A": {
+        "texto": "Década de 1950",
+        "explicacao_incorreta": "Na década de 1950 (1958), a CBG foi criada, o que foi um passo organizacional. A evolução técnica veio depois."
+      },
+      "B": {
+        "texto": "Década de 1980",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Década de 1920",
+        "explicacao_incorreta": "Nesta época, a ginástica no Brasil ainda era incipiente e praticada principalmente em clubes de imigrantes."
+      },
+      "D": {
+        "texto": "Década de 2000",
+        "explicacao_incorreta": "Na década de 2000, o Brasil já colhia os frutos dessa evolução, com o título mundial de Daiane dos Santos, mas o processo começou antes."
+      },
+      "E": {
+        "texto": "Década de 1890",
+        "explicacao_incorreta": "No século XIX, a ginástica foi introduzida no Brasil, mas o destaque internacional só veio quase um século depois."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O slide 'GINÁSTICA NO BRASIL' destaca: 'A partir dos anos 1980, com a chegada de técnicos estrangeiros e melhores centros de treinamento, o Brasil evoluiu tecnicamente e começou a conquistar destaque internacional'."
+  },
+  {
+    "enunciado": "Na ginástica artística, como é realizada a avaliação dos atletas?",
+    "alternativas": {
+      "A": {
+        "texto": "Por votação popular através da internet.",
+        "explicacao_incorreta": "A avaliação é técnica, feita por especialistas, e não por voto popular."
+      },
+      "B": {
+        "texto": "Por uma banca de juízes que avalia dificuldade e execução.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Pelo tempo que o atleta leva para completar a prova.",
+        "explicacao_incorreta": "O tempo é uma regra (há limites), mas a pontuação é baseada na qualidade da performance, não na velocidade."
+      },
+      "D": {
+        "texto": "Apenas pela nota de dificuldade da série, sem considerar os erros.",
+        "explicacao_incorreta": "A nota final é uma combinação da nota de dificuldade (o que o atleta se propõe a fazer) e da nota de execução (como ele faz), onde os erros são descontados."
+      },
+      "E": {
+        "texto": "Comparando a altura do atleta com a dos outros competidores.",
+        "explicacao_incorreta": "Características físicas não são critério de avaliação; a performance na prova é o que conta."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O slide 'GINÁSTICA ARTÍSTICA' afirma que os atletas 'são avaliados por uma banca de juízes. Os juízes avaliam a dificuldade da execução e a beleza dos movimentos, bem como a precisão com que são realizados'."
+  },
+  {
+    "enunciado": "Qual dos seguintes nomes NÃO é de um ginasta brasileiro de destaque internacional mencionado nos textos?",
+    "alternativas": {
+      "A": {
+        "texto": "Daiane dos Santos",
+        "explicacao_incorreta": "Daiane dos Santos é mencionada como a primeira campeã mundial brasileira."
+      },
+      "B": {
+        "texto": "Arthur Zanetti",
+        "explicacao_incorreta": "Arthur Zanetti é citado como o primeiro medalhista de ouro olímpico do Brasil."
+      },
+      "C": {
+        "texto": "Rebeca Andrade",
+        "explicacao_incorreta": "Rebeca Andrade é citada como um dos nomes que colocaram o Brasil entre as potências da ginástica."
+      },
+      "D": {
+        "texto": "Diego Hypolito",
+        "explicacao_incorreta": "Diego Hypolito é mencionado como medalhista de prata no Rio 2016."
+      },
+      "E": {
+        "texto": "Friedrich Jahn",
+        "explicacao_incorreta": null
+      }
+    },
+    "respostaCorreta": "E",
+    "justificativa": "Friedrich Ludwig Christoph Jahn é uma figura histórica alemã, conhecido como o 'pai da ginástica'. Os outros são atletas brasileiros de renome citados no material."
+  },
+  {
+    "enunciado": "As corridas de rua listadas no material são:",
+    "alternativas": {
+      "A": {
+        "texto": "100 metros e 200 metros.",
+        "explicacao_incorreta": "Estas são corridas de velocidade disputadas na pista."
+      },
+      "B": {
+        "texto": "Meia maratona e Maratona.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Corridas com barreiras e com obstáculos.",
+        "explicacao_incorreta": "Estas são provas de pista."
+      },
+      "D": {
+        "texto": "Revezamentos 4x100 e 4x400.",
+        "explicacao_incorreta": "Estas são provas de revezamento disputadas na pista."
+      },
+      "E": {
+        "texto": "Marcha atlética.",
+        "explicacao_incorreta": "Embora a marcha atlética possa ocorrer em circuitos de rua, o slide a lista como uma categoria separada, e as 'corridas de rua' especificadas são a meia maratona e a maratona."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "No slide 'ATLETISMO (CORRIDAS)', a seção 'CORRIDAS DE RUA' lista explicitamente: 'Meia maratona: 21 km' e 'Maratona: 42,195 km'."
+  },
+  {
+    "enunciado": "Qual evento histórico da antiguidade é citado como a razão para Pítia sugerir a volta dos jogos em 884 a.C.?",
+    "alternativas": {
+      "A": {
+        "texto": "Uma grande vitória militar contra os persas.",
+        "explicacao_incorreta": "A sugestão não foi para celebrar uma vitória, mas para solucionar um problema."
+      },
+      "B": {
+        "texto": "Uma erupção vulcânica que devastou a região.",
+        "explicacao_incorreta": "O texto menciona uma peste, não um desastre natural como uma erupção vulcânica."
+      },
+      "C": {
+        "texto": "Uma peste que atingia o Peloponeso.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "A construção de um novo templo para Zeus.",
+        "explicacao_incorreta": "A motivação citada foi a busca por uma intervenção divina para acabar com uma doença."
+      },
+      "E": {
+        "texto": "Uma crise econômica severa.",
+        "explicacao_incorreta": "O problema descrito no texto era uma crise de saúde pública (peste), não econômica."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Na seção 'Quando surgiu o Atletismo', o texto diz: '...já em 884 a.C, Pítia sugeriu ao rei da Élida, Ífito, trazer de volta os jogos, para que assim, os deuses pusessem fim a peste que atingia o Peloponeso'."
+  },
+  {
+    "enunciado": "Qual das seguintes afirmações sobre o atletismo antigo é VERDADEIRA de acordo com o texto?",
+    "alternativas": {
+      "A": {
+        "texto": "As corridas eram sempre individuais, nunca em equipe.",
+        "explicacao_incorreta": "Embora o revezamento seja mais conhecido como uma prova moderna, o texto não exclui a possibilidade de competições em grupo, e foca nas provas individuais descritas."
+      },
+      "B": {
+        "texto": "O atletismo antigo se resumia a três modalidades: corrida, lançamentos e saltos.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "As mulheres competiam em todas as modalidades, assim como os homens.",
+        "explicacao_incorreta": "Historicamente, a participação feminina nos jogos olímpicos antigos era restrita ou proibida."
+      },
+      "D": {
+        "texto": "Os lançamentos eram feitos apenas com objetos leves de madeira.",
+        "explicacao_incorreta": "O texto especifica que os lançamentos eram feitos com dardos (que poderiam ter madeira), mas também com 'pedras e discos de ferro ou bronze', que são pesados."
+      },
+      "E": {
+        "texto": "O vencedor do salto era aquele que saltava mais alto.",
+        "explicacao_incorreta": "A modalidade de salto descrita era em distância, e o vencedor era determinado pela soma da distância de três tentativas."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "Na seção 'As modalidades do atletismo antigo', o texto afirma: 'O atletismo foi um dos esportes que fizeram parte dos jogos olímpicos antigos, inicialmente se subdividindo em 3 (três) modalidades:', que são detalhadas a seguir como corrida, lançamentos e saltos."
+  },
+  {
+    "enunciado": "Por que a ginástica grega antiga era utilizada para preparar o corpo para outros esportes e para o treinamento militar?",
+    "alternativas": {
+      "A": {
+        "texto": "Porque era o único esporte praticado na época.",
+        "explicacao_incorreta": "Existiam outros esportes, como o próprio atletismo. A ginástica servia como base física para eles."
+      },
+      "B": {
+        "texto": "Porque desenvolvia capacidades físicas essenciais como força, flexibilidade e equilíbrio.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Porque as regras da ginástica eram as mesmas das batalhas.",
+        "explicacao_incorreta": "As regras são completamente diferentes. A ginástica desenvolvia as HABILIDADES físicas necessárias para a batalha, não seguia as mesmas regras."
+      },
+      "D": {
+        "texto": "Porque era uma forma de entretenimento antes dos combates.",
+        "explicacao_incorreta": "O propósito era a preparação física e mental, não o entretenimento pré-combate."
+      },
+      "E": {
+        "texto": "Porque garantia que todos os soldados tivessem a mesma altura e peso.",
+        "explicacao_incorreta": "A ginástica desenvolve capacidades físicas, mas não padroniza o biotipo dos praticantes."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O slide 'GINÁSTICA ARTÍSTICA (HISTÓRIA)' afirma que a ginástica 'era utilizada como uma forma de preparar o corpo tanto para a prática de outros esportes como para o treinamento militar'. Isso se deve ao fato, explicado em outro slide, de que a ginástica desenvolve 'precisão, força, flexibilidade, agilidade, coordenação e equilíbrio', que são fundamentais para diversas atividades."
+  },
+  {
+    "enunciado": "No atletismo moderno, qual a composição de uma equipe na prova de revezamento?",
+    "alternativas": {
+      "A": {
+        "texto": "Dois atletas, um para a primeira metade e outro para a segunda.",
+        "explicacao_incorreta": "As provas de revezamento padrão, como o 4x100 e o 4x400, são compostas por mais de dois atletas."
+      },
+      "B": {
+        "texto": "Quatro atletas.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Cinco atletas, sendo um reserva.",
+        "explicacao_incorreta": "A equipe que compete na pista é formada por quatro atletas."
+      },
+      "D": {
+        "texto": "Um número variável de atletas, dependendo da distância da prova.",
+        "explicacao_incorreta": "As provas olímpicas e mundiais de revezamento têm um número fixo de quatro atletas por equipe."
+      },
+      "E": {
+        "texto": "Oito atletas que correm em pares.",
+        "explicacao_incorreta": "A prova é uma sucessão de corridas individuais, não em pares. A equipe é composta por quatro corredores."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O slide 'CORRIDA DE REVEZAMENTO' inicia afirmando: 'Nas provas de revezamento, a equipe é composta por quatro atletas'."
+  },
+  {
+    "enunciado": "Na prova de salto com vara, o objetivo do atleta é:",
+    "alternativas": {
+      "A": {
+        "texto": "Saltar a maior distância possível usando a vara como apoio.",
+        "explicacao_incorreta": "O objetivo é transpor uma barra em altura, não alcançar distância."
+      },
+      "B": {
+        "texto": "Lançar a vara o mais longe possível.",
+        "explicacao_incorreta": "Isso descreveria um lançamento de dardo, não um salto com vara. A vara é um implemento para o salto."
+      },
+      "C": {
+        "texto": "Correr e, com o auxílio de uma vara flexível, passar por cima de uma barra horizontal (sarrafo).",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Equilibrar-se em cima da vara pelo maior tempo possível.",
+        "explicacao_incorreta": "A vara é usada para propulsão vertical, não para equilíbrio estático."
+      },
+      "E": {
+        "texto": "Dar três saltos consecutivos apoiando-se na vara.",
+        "explicacao_incorreta": "A descrição de três saltos consecutivos refere-se ao salto triplo, que não utiliza vara."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Embora o texto apenas liste o 'salto com vara', a questão se baseia no conhecimento geral da modalidade, que é ilustrada na imagem do slide 'ATLETISMO (SALTOS)'. O objetivo é usar a vara para ganhar altura e ultrapassar um sarrafo sem derrubá-lo."
+  },
+  {
+    "enunciado": "Qual dos seguintes objetivos NÃO está associado à prática da ginástica na Grécia Antiga, conforme os textos?",
+    "alternativas": {
+      "A": {
+        "texto": "Atingir a perfeição física.",
+        "explicacao_incorreta": "O texto afirma que os gregos praticavam movimentos e acrobacias 'com o intuito de atingir a perfeição física'."
+      },
+      "B": {
+        "texto": "Preparar o corpo para outros esportes.",
+        "explicacao_incorreta": "É mencionado que a ginástica grega era utilizada 'como uma forma de preparar o corpo para a prática de outros esportes'."
+      },
+      "C": {
+        "texto": "Treinamento militar.",
+        "explicacao_incorreta": "O texto cita que a ginástica preparava o corpo 'para o treinamento militar'."
+      },
+      "D": {
+        "texto": "Manutenção da boa forma física.",
+        "explicacao_incorreta": "O texto sobre a história da ginástica diz que os gregos 'a praticavam para a manutenção da boa forma física'."
+      },
+      "E": {
+        "texto": "Conquistar prêmios em dinheiro.",
+        "explicacao_incorreta": null
+      }
+    },
+    "respostaCorreta": "E",
+    "justificativa": "Todos os outros objetivos são explicitamente mencionados nos textos como razões para a prática da ginástica na antiguidade. A busca por prêmios em dinheiro não é citada como um dos principais objetivos dessa prática."
+  },
+  {
+    "enunciado": "O que é o 'Discóbolo' no contexto do atletismo antigo descrito no texto?",
+    "alternativas": {
+      "A": {
+        "texto": "O nome do atleta vencedor do lançamento de disco.",
+        "explicacao_incorreta": "Discóbolo se refere ao lançador ou ao ato de lançar o disco, mas no texto, tem um significado específico."
+      },
+      "B": {
+        "texto": "Uma barreira de terra de onde os atletas faziam os arremessos.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "O disco de ferro ou bronze que era lançado.",
+        "explicacao_incorreta": "O disco era o implemento, mas 'Discóbolo' no texto se refere ao local do lançamento."
+      },
+      "D": {
+        "texto": "Uma famosa estátua grega que representava um lançador de disco.",
+        "explicacao_incorreta": "Embora exista a famosa estátua 'O Discóbolo de Míron', o texto usa a palavra para descrever o local de lançamento."
+      },
+      "E": {
+        "texto": "Uma modalidade de corrida com discos nas mãos.",
+        "explicacao_incorreta": "Discóbolo está relacionado ao lançamento, não à corrida."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "Na seção 'Lançamentos', o texto afirma: 'Na antiguidade, os lançamentos eram realizados do Discóbolo, que era uma barreira feita de terra, na qual os atletas se posicionavam acima para fazer os arremessos'."
+  },
+  {
+    "enunciado": "Qual a principal regra que o corredor que vai receber o bastão deve seguir na zona de troca para que a passagem seja válida?",
+    "alternativas": {
+      "A": {
+        "texto": "Ele deve estar completamente parado ao receber o bastão.",
+        "explicacao_incorreta": "O corredor já inicia sua corrida para receber o bastão em movimento, otimizando a velocidade da equipe."
+      },
+      "B": {
+        "texto": "Ele deve receber o bastão antes de entrar na zona de troca.",
+        "explicacao_incorreta": "A troca deve ocorrer inteiramente DENTRO da zona de troca para ser válida."
+      },
+      "C": {
+        "texto": "Ele deve iniciar sua corrida no começo da zona e receber o bastão antes de sair dela.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Ele deve olhar para trás durante todo o percurso da troca.",
+        "explicacao_incorreta": "Na técnica do revezamento 4x100m, a troca é 'cega', ou seja, o corredor que recebe confia no sinal sonoro do companheiro e não olha para trás, para não perder velocidade."
+      },
+      "E": {
+        "texto": "Ele pode sair da zona de troca e depois voltar para pegar o bastão.",
+        "explicacao_incorreta": "A troca deve ser completada dentro dos limites da zona. Sair dela sem o bastão significa que a troca falhou naquele espaço."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O slide de revezamento explica: 'o corredor que receberá o bastão inicia sua corrida no começo da zona e deve recebê-lo antes de sair dela'."
+  },
+  {
+    "enunciado": "Qual dos aparelhos da ginástica artística é descrito como uma única barra a 2,8m do chão onde os movimentos devem ser contínuos?",
+    "alternativas": {
+      "A": {
+        "texto": "Barras Paralelas",
+        "explicacao_incorreta": "São duas barras, não uma única."
+      },
+      "B": {
+        "texto": "Trave de Equilíbrio",
+        "explicacao_incorreta": "A trave é um aparelho feminino e tem uma altura menor, em torno de 1,25m."
+      },
+      "C": {
+        "texto": "Barra Fixa",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Barras Assimétricas",
+        "explicacao_incorreta": "São duas barras em alturas diferentes, um aparelho feminino."
+      },
+      "E": {
+        "texto": "Salto",
+        "explicacao_incorreta": "O salto utiliza uma mesa, não uma barra para evoluções contínuas."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto descreve a 'Barra fixa' na seção de aparelhos masculinos como 'uma única barra a 2,8m do chão. O movimento deve ser contínuo, incluindo giros e mortais'."
+  },
+  {
+    "enunciado": "Qual ginasta foi a mais jovem a ganhar uma medalha nos Jogos Olímpicos de Montreal 1976?",
+    "alternativas": {
+      "A": {
+        "texto": "Larysa Latynina",
+        "explicacao_incorreta": "Larysa Latynina competiu em uma era anterior; sua última Olimpíada foi em 1964."
+      },
+      "B": {
+        "texto": "Daiane dos Santos",
+        "explicacao_incorreta": "Daiane dos Santos nasceu em 1983, portanto não competiu em 1976."
+      },
+      "C": {
+        "texto": "Nadia Comaneci",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Simone Biles",
+        "explicacao_incorreta": "Simone Biles nasceu em 1997 e é uma estrela da ginástica contemporânea."
+      },
+      "E": {
+        "texto": "Rebeca Andrade",
+        "explicacao_incorreta": "Rebeca Andrade nasceu em 1999."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto sobre 'Curiosidades' afirma que 'A romena Nadia Comaneci... foi a mais jovem ginasta a ganhar medalha' nos Jogos Olímpicos de Montreal 1976."
+  },
+  {
+    "enunciado": "No total, quantas medalhas olímpicas a ginasta soviética Larysa Latynina conquistou em sua carreira?",
+    "alternativas": {
+      "A": {
+        "texto": "9 medalhas (todas de ouro).",
+        "explicacao_incorreta": "Ela conquistou 9 ouros, mas o total de medalhas é maior, incluindo pratas e bronzes."
+      },
+      "B": {
+        "texto": "18 medalhas (9 ouros, 5 pratas e 4 bronzes).",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "10 medalhas, por ter sido a primeira a atingir a nota 10.",
+        "explicacao_incorreta": "A primeira nota 10 foi de Nadia Comaneci. O número de medalhas de Latynina é 18."
+      },
+      "D": {
+        "texto": "5 medalhas (2 pratas e 3 bronzes).",
+        "explicacao_incorreta": "Este número é muito inferior ao recorde de Latynina. Corresponde ao total de medalhas de Daiane dos Santos em Jogos Pan-americanos."
+      },
+      "E": {
+        "texto": "3 medalhas, uma de cada cor.",
+        "explicacao_incorreta": "Seu total de medalhas é muito superior, fazendo dela uma das maiores medalhistas olímpicas da história."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto detalha a conquista de Larysa Latynina: 'Ao todo em sua carreira ela obteve 9 ouros, 5 pratas e 4 bronzes', o que soma 18 medalhas."
+  },
+  {
+    "enunciado": "Quantas medalhas e de quais cores Daiane dos Santos possui em suas participações nos Jogos Pan-americanos, segundo o texto?",
+    "alternativas": {
+      "A": {
+        "texto": "Uma medalha de ouro.",
+        "explicacao_incorreta": "Daiane dos Santos foi campeã mundial, mas em Pan-americanos suas medalhas foram de prata e bronze."
+      },
+      "B": {
+        "texto": "Nove ouros, cinco pratas e quatro bronzes.",
+        "explicacao_incorreta": "Este é o recorde de medalhas olímpicas de Larysa Latynina, não de Daiane em Pan-americanos."
+      },
+      "C": {
+        "texto": "Duas pratas e três bronzes.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Três medalhas de ouro.",
+        "explicacao_incorreta": "O texto não atribui medalhas de ouro em Jogos Pan-americanos a Daiane dos Santos."
+      },
+      "E": {
+        "texto": "Uma prata e um bronze.",
+        "explicacao_incorreta": "O total de medalhas pan-americanas de Daiane listado no texto é de cinco."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto, ao falar de Daiane dos Santos, informa: 'Somando suas participações nos Jogos Pan-americanos Winnipeg 1999, Santo Domingo 2003 e Rio 2007, a ginasta possui cinco medalhas: duas de prata e três de bronze'."
+  },
+  {
+    "enunciado": "Qual é a principal característica dos movimentos exigidos no cavalo com alças?",
+    "alternativas": {
+      "A": {
+        "texto": "Movimentos estáticos de força, como a parada com braços abertos.",
+        "explicacao_incorreta": "A parada de força é um elemento obrigatório das argolas, não do cavalo com alças."
+      },
+      "B": {
+        "texto": "Movimentos de voo e grandes largadas, passando de uma barra para outra.",
+        "explicacao_incorreta": "Isso descreve os movimentos nas barras (fixa, paralelas ou assimétricas)."
+      },
+      "C": {
+        "texto": "Movimentos fluentes e contínuos, com mudanças do apoio de mão e passagens com as pernas.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Acrobacias de salto, com impulso a partir do aparelho.",
+        "explicacao_incorreta": "Isso se refere ao aparelho Salto, não ao cavalo com alças."
+      },
+      "E": {
+        "texto": "Giros rápidos em torno do próprio corpo sem usar as mãos.",
+        "explicacao_incorreta": "No cavalo com alças, o apoio constante das mãos é fundamental para a execução dos movimentos."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "A descrição do aparelho 'Cavalo com alças' especifica que 'São exigidos movimentos fluentes e contínuos, com mudanças do apoio de mão, tesouras e passagens com as pernas unidas e paralelas'."
+  },
+  {
+    "enunciado": "Qual dos seguintes atletas NÃO é um ginasta?",
+    "alternativas": {
+      "A": {
+        "texto": "Arthur Zanetti",
+        "explicacao_incorreta": "Arthur Zanetti é um ginasta brasileiro campeão olímpico nas argolas."
+      },
+      "B": {
+        "texto": "Rebeca Andrade",
+        "explicacao_incorreta": "Rebeca Andrade é uma ginasta brasileira multicampeã olímpica e mundial."
+      },
+      "C": {
+        "texto": "Nadia Comaneci",
+        "explicacao_incorreta": "Nadia Comaneci é uma das ginastas mais famosas da história."
+      },
+      "D": {
+        "texto": "Usain Bolt",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Daiane dos Santos",
+        "explicacao_incorreta": "Daiane dos Santos é uma ginasta brasileira campeã mundial no solo."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "Usain Bolt é um famoso velocista jamaicano, um atleta do Atletismo, não da Ginástica Artística. Todos os outros nomes são de ginastas mencionados nos textos."
+  },
+  {
+    "enunciado": "A corrida de revezamento é um exemplo de prova que exige, além da habilidade individual, um forte componente de:",
+    "alternativas": {
+      "A": {
+        "texto": "Força bruta.",
+        "explicacao_incorreta": "A força é importante, mas o sucesso no revezamento depende criticamente de outra habilidade."
+      },
+      "B": {
+        "texto": "Trabalho em equipe e sincronia.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Flexibilidade.",
+        "explicacao_incorreta": "A flexibilidade é mais crucial em esportes como a ginástica do que no revezamento."
+      },
+      "D": {
+        "texto": "Resistência de longa distância.",
+        "explicacao_incorreta": "As provas de revezamento (4x100, 4x400) são de velocidade e explosão, não de resistência de longa distância."
+      },
+      "E": {
+        "texto": "Arremesso preciso.",
+        "explicacao_incorreta": "Não há arremessos na corrida de revezamento; a troca é feita com uma passagem de bastão."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "A natureza da prova de revezamento, que envolve a passagem de um bastão de um corredor para o outro dentro de uma zona restrita e em alta velocidade, depende fundamentalmente da sincronia e do trabalho em equipe para ser bem-sucedida. O texto sobre revezamento detalha as regras que exigem essa coordenação."
+  },
+  {
+    "enunciado": "Qual a principal característica das provas de salto em altura e salto com vara?",
+    "alternativas": {
+      "A": {
+        "texto": "O objetivo é alcançar a maior distância horizontal.",
+        "explicacao_incorreta": "O objetivo é superar uma marca vertical (altura), não horizontal (distância)."
+      },
+      "B": {
+        "texto": "São provas de saltos verticais.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Ambas exigem a aterrissagem em uma caixa de areia.",
+        "explicacao_incorreta": "A caixa de areia é usada nos saltos em distância e triplo. No salto em altura e com vara, a aterrissagem é feita em um colchão grande."
+      },
+      "D": {
+        "texto": "São as únicas provas de campo do atletismo.",
+        "explicacao_incorreta": "Os lançamentos (dardo, disco, etc.) e os outros saltos (distância, triplo) também são provas de campo."
+      },
+      "E": {
+        "texto": "Nelas, o atleta não pode correr antes de saltar.",
+        "explicacao_incorreta": "Em ambas as provas, o atleta realiza uma corrida de aproximação para ganhar velocidade e impulso para o salto."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "As provas de atletismo são divididas entre as que buscam uma marca horizontal (distância, como o salto em distância e os lançamentos) e as que buscam uma marca vertical (altura). O salto em altura e o salto com vara se encaixam nesta segunda categoria."
+  },
+  {
+    "enunciado": "Segundo o texto, o que motivou o desenvolvimento de modalidades como o Atletismo desde o início da humanidade?",
+    "alternativas": {
+      "A": {
+        "texto": "A necessidade de criar rituais religiosos complexos.",
+        "explicacao_incorreta": "Embora os esportes tenham sido usados em rituais, a motivação original descrita é mais básica e ligada à sobrevivência e ao instinto."
+      },
+      "B": {
+        "texto": "A ausência de outras formas de lazer.",
+        "explicacao_incorreta": "A motivação descrita é mais profunda do que simplesmente a busca por lazer; está ligada ao instinto de competir e sobreviver."
+      },
+      "C": {
+        "texto": "O desejo de competição e o desenvolvimento de habilidades de sobrevivência.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "A ordem dos deuses, transmitida por oráculos.",
+        "explicacao_incorreta": "Oráculos são mencionados no contexto da volta dos jogos para acabar com uma peste, mas a origem primordial do esporte é ligada a instintos humanos."
+      },
+      "E": {
+        "texto": "A imitação dos movimentos dos animais.",
+        "explicacao_incorreta": "Embora a observação da natureza possa ter inspirado movimentos, o texto aponta o 'desejo de competição' como a principal força motriz."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O primeiro texto afirma que 'Desde o início da existência da humanidade, o homem é motivado pelo desejo de competição, correr, saltar, lançar, com isso, diversas modalidades com o intuito de alimentar essa necessidade foram desenvolvidas'."
+  },
+  {
+    "enunciado": "Qual a principal diferença entre as barras paralelas (masculino) e as barras assimétricas (feminino)?",
+    "alternativas": {
+      "A": {
+        "texto": "As barras paralelas são de madeira e as assimétricas são de metal.",
+        "explicacao_incorreta": "Ambos os aparelhos modernos são feitos de materiais como fibra de vidro com revestimento de madeira, não havendo essa distinção fundamental de material."
+      },
+      "B": {
+        "texto": "Nas barras paralelas o ginasta não pode soltar as mãos, enquanto nas assimétricas sim.",
+        "explicacao_incorreta": "Em ambos os aparelhos ocorrem movimentos de largada e retomada das barras."
+      },
+      "C": {
+        "texto": "As barras paralelas estão na mesma altura, enquanto as assimétricas estão em alturas diferentes.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "As barras paralelas são usadas para movimentos de força estática e as assimétricas para giros.",
+        "explicacao_incorreta": "Ambos os aparelhos envolvem movimentos dinâmicos e de giro. A força estática é mais característica das argolas."
+      },
+      "E": {
+        "texto": "Não há diferença, são apenas nomes diferentes para o mesmo aparelho.",
+        "explicacao_incorreta": "São dois aparelhos distintos, com características e exigências técnicas diferentes, usados em categorias de gênero diferentes."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O próprio nome dos aparelhos indica a diferença fundamental. 'Paralelas' implica na mesma altura, enquanto 'Assimétricas' (sem simetria) implica em alturas diferentes. O texto descreve as barras assimétricas como 'duas barras paralelas de alturas diferentes'."
+  },
+  {
+    "enunciado": "A ginástica é um esporte que exige alto domínio corporal. Qual das alternativas melhor descreve o que é 'domínio corporal' nesse contexto?",
+    "alternativas": {
+      "A": {
+        "texto": "Ter o corpo mais pesado e musculoso que os adversários.",
+        "explicacao_incorreta": "Domínio corporal não se refere ao tamanho, mas sim ao controle e à consciência sobre os movimentos."
+      },
+      "B": {
+        "texto": "A capacidade de controlar os movimentos do corpo com precisão, força, flexibilidade e equilíbrio.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Saber dominar os adversários em uma luta corpo a corpo.",
+        "explicacao_incorreta": "Isso se aplica a esportes de combate, não à ginástica artística."
+      },
+      "D": {
+        "texto": "A capacidade de permanecer imóvel por longos períodos.",
+        "explicacao_incorreta": "A ginástica é um esporte extremamente dinâmico. O domínio corporal se manifesta no controle do movimento, não na imobilidade."
+      },
+      "E": {
+        "texto": "Conseguir imitar perfeitamente os movimentos de outros ginastas.",
+        "explicacao_incorreta": "Embora a aprendizagem envolva observação, o domínio corporal é a capacidade de executar os próprios movimentos com perfeição, não apenas de imitar."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O slide sobre Ginástica Artística afirma que 'o domínio corporal é uma das principais características desses atletas', o que está diretamente ligado às exigências de 'precisão, força, flexibilidade, agilidade, coordenação e equilíbrio' mencionadas."
+  },
+  {
+    "enunciado": "Qual dos seguintes não é um tipo de corrida de pista mencionado no material?",
+    "alternativas": {
+      "A": {
+        "texto": "Corridas de velocidade",
+        "explicacao_incorreta": "São mencionadas (100m, 200m, 400m)."
+      },
+      "B": {
+        "texto": "Corridas de meio-fundo",
+        "explicacao_incorreta": "São mencionadas (800m, 1500m, etc.)."
+      },
+      "C": {
+        "texto": "Corridas com barreiras",
+        "explicacao_incorreta": "São mencionadas (100m, 110m, 400m)."
+      },
+      "D": {
+        "texto": "Revezamentos",
+        "explicacao_incorreta": "São mencionados (4x100m, 4x400m)."
+      },
+      "E": {
+        "texto": "Cross country",
+        "explicacao_incorreta": null
+      }
+    },
+    "respostaCorreta": "E",
+    "justificativa": "Cross country é uma modalidade de corrida em terreno natural (grama, terra), mas não é listada no slide entre as corridas de PISTA ou de RUA. As categorias listadas são velocidade, meio-fundo, barreiras e revezamentos (para pista) e meia maratona e maratona (para rua)."
+  },
+  {
+    "enunciado": "O que a criação da Confederação Brasileira de Ginástica (CBG) em 1958 representou para o esporte no Brasil?",
+    "alternativas": {
+      "A": {
+        "texto": "A introdução da ginástica no país, que antes não existia.",
+        "explicacao_incorreta": "A ginástica já existia no Brasil desde o século XIX, trazida por imigrantes. A CBG veio para organizar o esporte que já era praticado."
+      },
+      "B": {
+        "texto": "O início da organização do esporte em nível nacional.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "A primeira medalha olímpica do Brasil na modalidade.",
+        "explicacao_incorreta": "A primeira medalha olímpica veio muito depois, em 2012, com Arthur Zanetti."
+      },
+      "D": {
+        "texto": "A proibição da prática da ginástica por estrangeiros no Brasil.",
+        "explicacao_incorreta": "Pelo contrário, a vinda de técnicos estrangeiros, especialmente após a criação da CBG, foi fundamental para o desenvolvimento técnico do Brasil."
+      },
+      "E": {
+        "texto": "A fusão da ginástica com o atletismo, criando um novo esporte.",
+        "explicacao_incorreta": "A CBG foi criada para organizar a ginástica como um esporte independente."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto afirma que em 1958 'foi criada a Confederação Brasileira de Ginástica (CBG), organizando o esporte no país', indicando que seu papel foi dar uma estrutura formal e nacional à modalidade."
+  },
+  {
+    "enunciado": "No salto em distância, a medição da marca é feita a partir de qual ponto?",
+    "alternativas": {
+      "A": {
+        "texto": "Do ponto onde o atleta iniciou a corrida.",
+        "explicacao_incorreta": "A corrida de aproximação não entra na medição do salto."
+      },
+      "B": {
+        "texto": "Do ponto mais distante que o atleta alcançou na caixa de areia, independentemente da parte do corpo.",
+        "explicacao_incorreta": "A medição é feita a partir da marca mais próxima da tábua de salto, não da mais distante."
+      },
+      "C": {
+        "texto": "Da tábua de salto até a primeira marca deixada pelo atleta na areia (a mais próxima da tábua).",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Da metade da pista de corrida até o centro da caixa de areia.",
+        "explicacao_incorreta": "A medição é precisa e leva em conta a tábua de salto e a marca na areia."
+      },
+      "E": {
+        "texto": "Apenas se o atleta cair em pé; se cair sentado, o salto é inválido.",
+        "explicacao_incorreta": "O atleta pode cair sentado ou usar as mãos para se equilibrar (desde que não seja para trás da marca inicial), e o salto é válido. A medição é feita da marca mais recuada."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Embora o texto não detalhe a regra, a questão se baseia no conhecimento fundamental da modalidade 'salto em distância'. A medição oficial é feita em linha reta da borda da tábua de impulsão (a linha de falta) até a marca na areia mais próxima dessa tábua, deixada por qualquer parte do corpo do atleta."
+  },
+  {
+    "enunciado": "Qual dos seguintes aparelhos é considerado o de maior exigência de força pura na ginástica artística masculina?",
+    "alternativas": {
+      "A": {
+        "texto": "Solo",
+        "explicacao_incorreta": "O solo exige muita força, especialmente nas pernas para os saltos, mas há outro aparelho ainda mais focado na força dos membros superiores."
+      },
+      "B": {
+        "texto": "Salto",
+        "explicacao_incorreta": "O salto é uma prova de explosão e potência, mas a sustentação de força é mais exigida em outro aparelho."
+      },
+      "C": {
+        "texto": "Cavalo com alças",
+        "explicacao_incorreta": "O cavalo com alças exige muita força de sustentação e resistência, mas as argolas são famosas pela força estática e dinâmica."
+      },
+      "D": {
+        "texto": "Argolas",
+        "explicacao_incorreta": null
+      },
+      "E": {
+        "texto": "Barra fixa",
+        "explicacao_incorreta": "A barra fixa exige muita força, mas é um aparelho mais dinâmico (de balanço), enquanto as argolas são conhecidas por suas posições de força estática."
+      }
+    },
+    "respostaCorreta": "D",
+    "justificativa": "O texto descreve as argolas como um 'aparelho que exige força e concentração' e menciona exercícios obrigatórios como 'a parada com os braços abertos', uma posição que demonstra extrema força de sustentação. É amplamente reconhecido como o aparelho de força por excelência."
+  },
+  {
+    "enunciado": "Qual a principal razão para o atletismo ser considerado a prática esportiva mais antiga?",
+    "alternativas": {
+      "A": {
+        "texto": "Porque foi o primeiro esporte a ter um livro de regras escrito.",
+        "explicacao_incorreta": "A antiguidade do atletismo vem de seus movimentos serem intrínsecos à humanidade, não da formalização de suas regras."
+      },
+      "B": {
+        "texto": "Porque seus movimentos (correr, saltar, lançar) são os mais comuns e naturais para o ser humano desde a pré-história.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Porque é o esporte que dá mais dinheiro aos atletas.",
+        "explicacao_incorreta": "A questão financeira é um aspecto moderno e não tem relação com a antiguidade da prática."
+      },
+      "D": {
+        "texto": "Porque é o único esporte mencionado na Bíblia.",
+        "explicacao_incorreta": "O texto-base não faz referência à Bíblia, mas sim à mitologia grega e aos movimentos naturais do homem."
+      },
+      "E": {
+        "texto": "Porque foi criado pelo primeiro rei da Grécia.",
+        "explicacao_incorreta": "O texto liga a origem do atletismo a necessidades humanas e à mitologia, não a um decreto real específico."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O slide 'ATLETISMO' reforça essa ideia ao dizer que suas modalidades 'compreendem os movimentos mais comuns para as pessoas desde a Antiguidade, como, por exemplo: corrida, lançamentos e saltos'."
+  },
+  {
+    "enunciado": "Na ginástica artística, tanto homens quanto mulheres competem na soma de pontos individualmente e por equipe. Como essa competição é chamada?",
+    "alternativas": {
+      "A": {
+        "texto": "Finais por aparelho",
+        "explicacao_incorreta": "As finais por aparelho são competições separadas, onde os atletas competem em um único aparelho para definir o campeão daquele específico."
+      },
+      "B": {
+        "texto": "Individual Geral (All-Around)",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Torneio de duplas",
+        "explicacao_incorreta": "Não existe competição de duplas na ginástica artística; as disputas são individuais ou por equipe."
+      },
+      "D": {
+        "texto": "Circuito mundial",
+        "explicacao_incorreta": "Circuito mundial é o nome de uma série de competições ao longo do ano, não de uma prova específica dentro de uma competição."
+      },
+      "E": {
+        "texto": "Desafio de equipes",
+        "explicacao_incorreta": "A competição por equipes é uma parte, mas a soma de pontos para definir o melhor ginasta em todos os aparelhos é o Individual Geral."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto menciona que 'Tanto os homens como as mulheres competem na soma de pontos, individualmente e por equipe'. A competição que soma os pontos de todos os aparelhos de um ginasta para encontrar o mais completo é universalmente conhecida como Individual Geral ou All-Around."
+  },
+  {
+    "enunciado": "Qual era a finalidade das competições esportivas realizadas por Aquiles, segundo a Ilíada de Homero citada no texto?",
+    "alternativas": {
+      "A": {
+        "texto": "Escolher o soldado mais forte para a guerra.",
+        "explicacao_incorreta": "O contexto da passagem citada não é de seleção militar, mas sim de honra e ritual."
+      },
+      "B": {
+        "texto": "Arrecadar fundos para a cidade.",
+        "explicacao_incorreta": "A motivação descrita não era econômica."
+      },
+      "C": {
+        "texto": "Honrar os deuses e homenagear os visitantes.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Apenas para seu próprio entretenimento.",
+        "explicacao_incorreta": "As competições tinham um significado social e religioso mais profundo do que o mero entretenimento pessoal."
+      },
+      "E": {
+        "texto": "Comemorar o fim de uma peste.",
+        "explicacao_incorreta": "O fim de uma peste foi o motivo para a volta dos jogos em outra ocasião, não na passagem da Ilíada sobre Aquiles."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O texto, após citar a passagem de Aquiles, generaliza o costume grego: 'Os gregos tinham o costume de realizar competições esportivas para honrar os deuses e homenagear os visitantes'. As competições de Aquiles se inserem nesse costume."
+  },
+  {
+    "enunciado": "Qual das seguintes afirmações sobre a ginástica no Brasil é INCORRETA segundo os textos?",
+    "alternativas": {
+      "A": {
+        "texto": "A ginástica foi trazida ao Brasil por imigrantes europeus.",
+        "explicacao_incorreta": "Esta afirmação é correta. O texto diz que foi trazida 'por imigrantes europeus, principalmente alemães e suíços'."
+      },
+      "B": {
+        "texto": "Nomes como Daiane dos Santos e Rebeca Andrade ajudaram a colocar o Brasil entre as potências da ginástica.",
+        "explicacao_incorreta": "Esta afirmação é correta. O texto os cita como nomes que 'colocaram o país entre as potências da ginástica mundial'."
+      },
+      "C": {
+        "texto": "O Brasil sempre foi uma potência na ginástica, desde o século XIX.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "A Confederação Brasileira de Ginástica (CBG) foi criada em 1958.",
+        "explicacao_incorreta": "Esta afirmação é correta. O texto menciona a criação da CBG neste ano."
+      },
+      "E": {
+        "texto": "A evolução técnica do Brasil se acentuou a partir dos anos 1980.",
+        "explicacao_incorreta": "Esta afirmação é correta. O texto cita os anos 1980 como o período de grande evolução técnica."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "Esta afirmação é incorreta. O texto deixa claro que o Brasil evoluiu tecnicamente e começou a conquistar destaque internacional apenas a partir dos anos 1980, não sendo uma potência desde o início."
+  },
+  {
+    "enunciado": "Qual dos seguintes esportes é classificado como 'técnico-combinatório'?",
+    "alternativas": {
+      "A": {
+        "texto": "Futebol",
+        "explicacao_incorreta": "Futebol é um esporte de invasão, onde o objetivo é marcar pontos invadindo o campo adversário."
+      },
+      "B": {
+        "texto": "Ginástica Artística",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "Basquete",
+        "explicacao_incorreta": "Basquete é um esporte de invasão."
+      },
+      "D": {
+        "texto": "Vôlei",
+        "explicacao_incorreta": "Vôlei é um esporte de rede/quadra dividida."
+      },
+      "E": {
+        "texto": "Natação (100m livre)",
+        "explicacao_incorreta": "A natação de velocidade é um esporte de marca, onde o objetivo é fazer o menor tempo."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O slide 'GINÁSTICA ARTÍSTICA' usa a própria ginástica como o principal exemplo de esporte técnico-combinatório, onde a avaliação da performance por juízes é o fator determinante."
+  },
+  {
+    "enunciado": "Qual era a medida aproximada de um dardo no atletismo antigo e qual material compunha sua ponta?",
+    "alternativas": {
+      "A": {
+        "texto": "3 metros, com ponta de bronze.",
+        "explicacao_incorreta": "A medida informada no texto é menor, e o material da ponta era ferro."
+      },
+      "B": {
+        "texto": "1,80 metros, com ponta de ferro.",
+        "explicacao_incorreta": null
+      },
+      "C": {
+        "texto": "2,50 metros, com ponta de pedra.",
+        "explicacao_incorreta": "A medida e o material estão incorretos conforme o texto."
+      },
+      "D": {
+        "texto": "1,50 metros, sem ponta afiada.",
+        "explicacao_incorreta": "O texto especifica uma medida maior e a presença de uma ponta de ferro afiada."
+      },
+      "E": {
+        "texto": "2 metros, com ponta de madeira endurecida.",
+        "explicacao_incorreta": "A medida está próxima, mas o material da ponta era ferro, para facilitar a marcação no solo."
+      }
+    },
+    "respostaCorreta": "B",
+    "justificativa": "O texto sobre 'Lançamentos' descreve os dardos: 'mediam aproximadamente 1,80m, contendo uma parte de ferro afiada em sua ponta'."
+  },
+  {
+    "enunciado": "Qual é a principal diferença entre o salto em distância e o salto triplo?",
+    "alternativas": {
+      "A": {
+        "texto": "No salto em distância o atleta salta para frente e no triplo salta para trás.",
+        "explicacao_incorreta": "Em ambos os saltos, o movimento é para frente, em direção à caixa de areia."
+      },
+      "B": {
+        "texto": "O salto em distância é medido em metros e o salto triplo em centímetros.",
+        "explicacao_incorreta": "Ambos são medidos usando o sistema métrico, geralmente em metros e centímetros."
+      },
+      "C": {
+        "texto": "O salto em distância tem um único impulso, enquanto o salto triplo tem uma sequência de três impulsos (pulos) antes da queda.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "O salto em distância é uma prova masculina e o salto triplo é feminina.",
+        "explicacao_incorreta": "Ambas as provas são disputadas por homens e mulheres."
+      },
+      "E": {
+        "texto": "O salto em distância é feito com vara e o salto triplo sem.",
+        "explicacao_incorreta": "Nenhum dos dois utiliza vara. A vara é usada no salto com vara."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "A nomenclatura das provas já indica a diferença. O salto em distância é um único salto após a corrida. O salto triplo, como o nome sugere, envolve uma sequência de três fases de salto após a corrida, o que o torna tecnicamente mais complexo."
+  },
+  {
+    "enunciado": "A ginástica artística combina sequências de exercícios acrobáticos em diferentes tipos de aparelhos. O que são exercícios acrobáticos?",
+    "alternativas": {
+      "A": {
+        "texto": "Movimentos de dança lenta e controlada.",
+        "explicacao_incorreta": "Embora a ginástica tenha elementos de dança, os exercícios acrobáticos são caracterizados por sua dificuldade, dinamismo e risco, como saltos e giros."
+      },
+      "B": {
+        "texto": "Exercícios de levantamento de peso.",
+        "explicacao_incorreta": "Isso define o esporte de halterofilismo. A ginástica usa o peso do próprio corpo."
+      },
+      "C": {
+        "texto": "Movimentos que exigem grande habilidade, agilidade e coordenação, como saltos mortais e piruetas.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Correr em alta velocidade em um curto espaço de tempo.",
+        "explicacao_incorreta": "Isso descreve uma corrida de velocidade (sprint), não um exercício acrobático."
+      },
+      "E": {
+        "texto": "Exercícios feitos exclusivamente em equipe.",
+        "explicacao_incorreta": "Exercícios acrobáticos são realizados individualmente, mesmo quando fazem parte de uma competição por equipes."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O contexto da ginástica artística e a palavra 'acrobático' referem-se a movimentos complexos e espetaculares que desafiam a gravidade e exigem controle corporal extremo, como os exemplos citados."
+  },
+  {
+    "enunciado": "Qual é a principal diferença entre o salto em distância e o salto triplo?",
+    "alternativas": {
+      "A": {
+        "texto": "No salto em distância o atleta salta para frente e no triplo salta para trás.",
+        "explicacao_incorreta": "Em ambos os saltos, o movimento é para frente, em direção à caixa de areia."
+      },
+      "B": {
+        "texto": "O salto em distância é medido em metros e o salto triplo em centímetros.",
+        "explicacao_incorreta": "Ambos são medidos usando o sistema métrico, geralmente em metros e centímetros."
+      },
+      "C": {
+        "texto": "O salto em distância tem um único impulso, enquanto o salto triplo tem uma sequência de três impulsos (pulos) antes da queda.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "O salto em distância é uma prova masculina e o salto triplo é feminina.",
+        "explicacao_incorreta": "Ambas as provas são disputadas por homens e mulheres."
+      },
+      "E": {
+        "texto": "O salto em distância é feito com vara e o salto triplo sem.",
+        "explicacao_incorreta": "Nenhum dos dois utiliza vara. A vara é usada no salto com vara."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "A nomenclatura das provas já indica a diferença. O salto em distância é um único salto após a corrida. O salto triplo, como o nome sugere, envolve uma sequência de três fases de salto após a corrida, o que o torna tecnicamente mais complexo."
+  },
+  {
+    "enunciado": "A ginástica artística combina sequências de exercícios acrobáticos em diferentes tipos de aparelhos. O que são exercícios acrobáticos?",
+    "alternativas": {
+      "A": {
+        "texto": "Movimentos de dança lenta e controlada.",
+        "explicacao_incorreta": "Embora a ginástica tenha elementos de dança, os exercícios acrobáticos são caracterizados por sua dificuldade, dinamismo e risco, como saltos e giros."
+      },
+      "B": {
+        "texto": "Exercícios de levantamento de peso.",
+        "explicacao_incorreta": "Isso define o esporte de halterofilismo. A ginástica usa o peso do próprio corpo."
+      },
+      "C": {
+        "texto": "Movimentos que exigem grande habilidade, agilidade e coordenação, como saltos mortais e piruetas.",
+        "explicacao_incorreta": null
+      },
+      "D": {
+        "texto": "Correr em alta velocidade em um curto espaço de tempo.",
+        "explicacao_incorreta": "Isso descreve uma corrida de velocidade (sprint), não um exercício acrobático."
+      },
+      "E": {
+        "texto": "Exercícios feitos exclusivamente em equipe.",
+        "explicacao_incorreta": "Exercícios acrobáticos são realizados individualmente, mesmo quando fazem parte de uma competição por equipes."
+      }
+    },
+    "respostaCorreta": "C",
+    "justificativa": "O contexto da ginástica artística e a palavra 'acrobático' referem-se a movimentos complexos e espetaculares que desafiam a gravidade e exigem controle corporal extremo, como os exemplos citados."
+  }
+]
